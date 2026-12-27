@@ -1,0 +1,21 @@
+id,category,en,zh,definition_en,definition_zh,source
+cast-gravity,process,Gravity casting,重力铸造,Filling the mold mainly through gravitational flow.,主要依靠重力流动填充模具。,cast-background
+cast-low-pressure,process,Low-pressure casting,低压铸造,Using applied low pressure to assist melt delivery into a mold.,借助施加的低压将金属熔体送入模具。,cast-background
+cast-die-casting,process,High-pressure die casting,高压压铸,Forcing molten metal into a reusable die under pressure.,在压力下将金属熔体压入可重复使用的模具。,cast-background
+cast-sand-casting,process,Sand casting,砂型铸造,Pouring metal into a cavity formed in a sand mold.,将金属液浇入由砂型形成的型腔。,cast-background
+cast-investment,process,Investment casting,熔模铸造,Casting into a mold formed around a pattern that is removed before filling.,在先制壳并移除模样后形成的型腔中铸造。,cast-background
+cast-trim,process,Gate and riser removal,去除浇冒口,Separating feed features from the cast component.,将进料与补缩相关的工艺附体从铸件分离。,cast-background
+cast-machining,process,Post-casting machining,铸后机加工,Removing material from an already cast part in a separate step.,对已铸造的制件另行实施切削去料。,cast-background
+cast-inspection,process,Casting inspection,铸件检验,Checking named casting features in a stated manufacturing condition.,在明确制造状态下检查指定铸件特征。,cast-background
+cast-pattern,tooling,Pattern,模样,The model used to form a mold or its cavity.,用于造型或形成型腔的模型。,cast-background
+cast-die,tooling,Reusable die,可重复使用的金属模,A durable tool used to shape multiple castings.,用于多件铸件成形的可反复使用工装。,cast-background
+cast-core,tooling,Casting core,型芯,A tool element used to form an internal cavity or feature.,用于形成内部空腔或特征的工装元件。,cast-background
+cast-melt,material,Metal melt,金属熔体,Liquid metal supplied to the casting operation.,供给铸造工序的液态金属。,cast-background
+cast-gate,feature,Gate,内浇口,An opening carrying melt from a runner into the cavity.,把熔体从流道导入型腔的开口。,cast-background
+cast-riser,feature,Riser,冒口,A reservoir that can feed liquid metal during solidification.,在凝固期间可以补给液态金属的储液部位。,cast-background
+cast-solidification,characteristic,Solidification,凝固,The transition from liquid metal to solid in the casting.,铸件中的金属从液态转为固态。,cast-background
+cast-as-cast,context,As-cast condition,铸态,The condition after casting and before the stated secondary treatment.,铸造之后且尚未实施所述二次处理的状态。,cast-background
+cast-machined,context,Machined condition,机加工后状态,The state of a feature after the stated cutting operation.,某个特征在所述切削工序之后的状态。,cast-background
+cast-allowance,characteristic,Machining allowance,机加工余量,Material intentionally left for later cutting.,有意留给后续切削去除的材料余量。,cast-background
+cast-porosity,characteristic,Porosity,孔隙,Voids in the material described with a stated observation method.,以明确观察方法描述的材料内部孔洞。,cast-background
+cast-measurement,evidence,Feature measurement,特征实测,An observation tied to one feature and its manufacturing state.,绑定到特定特征及其制造状态的测量观测。,editorial

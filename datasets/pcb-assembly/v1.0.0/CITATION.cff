@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: 'Please cite this Zenodo version DOI when using the dataset.'
+type: dataset
+title: "PCB Assembly: Bilingual Vocabulary and Process Annotation Guide"
+authors:
+  - name: MechanoFab
+version: '1.0.0'
+doi: '10.5281/zenodo.25680349'
+url: 'https://doi.org/10.5281/zenodo.25680349'
+license: CC-BY-4.0

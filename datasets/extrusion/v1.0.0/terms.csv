@@ -1,0 +1,21 @@
+id,category,en,zh,definition_en,definition_zh,source
+ext-metal-extrusion,process,Metal extrusion,金属挤压,Forcing metal through a die to create a longitudinal form.,使金属通过模具形成沿长度方向延伸的形材。,ext-background
+ext-polymer-extrusion,process,Polymer extrusion,聚合物挤出,Advancing polymer through a die to form a continuous product.,使聚合物通过口模形成连续制品。,ext-background
+ext-direct,process,Direct extrusion,正向挤压,Extruding the metal in the same direction as the motion of the ram.,制品流出方向与挤压杆推进方向相同的金属挤压。,ext-background
+ext-calibration,process,Sizing,定径,Controlling the shape of an extrudate in a sizing stage.,在定径阶段约束挤出料的形状。,ext-background
+ext-cooling,process,Cooling,冷却,Reducing the temperature of the formed material as a distinct operation.,作为独立工序降低已成形材料的温度。,ext-background
+ext-cutting,process,Cut to length,定尺切割,Dividing a continuous profile into specified lengths.,将连续型材切分为规定长度的料段。,ext-background
+ext-machining,process,Post-extrusion machining,挤出后机加工,Removing material from a profile after extrusion.,从已挤出的型材上另行去除材料。,ext-background
+ext-inspection,process,Profile inspection,型材检验,Checking named profile features at a stated processing stage.,在明确加工阶段检查指定型材特征。,ext-background
+ext-billet,material,Billet,坯锭,A solid feed blank used as stock for metal extrusion.,用作金属挤压来料的固体坯件。,ext-background
+ext-feedstock,material,Polymer feedstock,聚合物原料,Material supplied to the extruder in its recorded feed form.,按所记录料态送入挤出机的材料。,ext-background
+ext-extrudate,object,Extrudate,挤出物,Material emerging from the die after shaping.,经口模成形后排出的材料。,ext-background
+ext-die,tooling,Extrusion die,挤出模具,The tool opening and passages that shape the outgoing material.,通过其开口及流道约束出料形状的模具。,ext-background
+ext-mandrel,tooling,Mandrel,芯模,A tool member that helps define an internal opening.,用于形成内部开口的模具元件。,ext-background
+ext-screw,tooling,Extruder screw,挤出螺杆,A rotating member that conveys and works polymer in the extruder.,在挤出机中输送与作用于聚合物的旋转元件。,ext-background
+ext-profile,feature,Profile cross-section,型材截面,The shape seen by cutting across the profile length direction.,沿垂直于型材长度方向切开所见的形状。,ext-background
+ext-wall,feature,Wall thickness,壁厚,The local thickness of a named wall in the profile section.,型材截面中指定壁部的局部厚度。,ext-background
+ext-length,feature,Cut length,下料长度,The length of the individual piece after cutoff.,切断后单个料段的长度。,ext-background
+ext-straightness,characteristic,Straightness,直线度,Deviation from a straight reference for a named line feature.,指定线状特征相对于直线基准的偏离情况。,ext-background
+ext-twist,characteristic,Profile twist,型材扭转,A change in section orientation along the profile length.,沿型材长度方向发生的截面朝向变化。,ext-background
+ext-design,evidence,Section requirement,截面设计要求,A specified section criterion rather than a verified observation.,截面的指定判定要求，而非已验证的观测值。,editorial

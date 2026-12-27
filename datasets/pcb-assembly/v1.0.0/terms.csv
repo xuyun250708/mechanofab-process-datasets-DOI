@@ -1,0 +1,21 @@
+id,category,en,zh,definition_en,definition_zh,source
+pcba-printing,process,Solder paste printing,焊膏印刷,Depositing a patterned layer of solder paste onto board locations.,在线路板指定位置施加图形化焊膏层。,pcba-background
+pcba-placing,process,Component placement,元件贴装,Positioning components on their specified board locations.,将元件放到线路板的指定位置。,pcba-background
+pcba-reflow,process,Reflow soldering,回流焊,Heating applied solder to form joints when it cools.,加热预置焊料，使其冷却后形成接头。,pcba-background
+pcba-through-hole,process,Through-hole assembly,通孔装联,Mounting leaded components through holes in the board.,将带引线元件通过板上的孔进行装联。,pcba-background
+pcba-wave,process,Wave soldering,波峰焊,Forming joints by passing the board over a solder wave.,使线路板经过焊料波峰以形成焊接接头。,pcba-background
+pcba-optical,process,Optical inspection,光学检查,Inspecting optically observable assembly features.,通过光学方式检查可观测的装联特征。,pcba-background
+pcba-functional,process,Board functional test,板级功能测试,Checking specified functions on the assembled board.,在装联后的板件上检查指定功能。,pcba-background
+pcba-rework,process,Assembly rework,装联返工,Repeating or correcting a local process on a specified assembly feature.,在指定装联特征上重复或纠正局部工序。,pcba-background
+pcba-bare-board,object,Bare board,裸板,The fabricated board before component assembly.,尚未装联元件的已制成线路板。,pcba-background
+pcba-assembled-board,object,Assembled board,已装联板,A board after components have been attached.,已经装接元件的线路板。,pcba-background
+pcba-surface-mount,context,Surface-mount technology,表面贴装技术,Board assembly in which components attach at surface locations.,元件装接于线路板表面指定位置的装联方式。,pcba-background
+pcba-component,object,Electronic component,电子元件,A discrete item mounted on the board.,装接于线路板上的独立器件。,pcba-background
+pcba-stencil,tooling,Printing stencil,印刷模板,A tool with openings that define paste deposition locations.,利用开口规定焊膏沉积位置的工装。,pcba-background
+pcba-paste,material,Solder paste,焊膏,A paste containing solder particles for later joining.,含焊料颗粒并用于后续接合的膏状材料。,pcba-background
+pcba-lead,feature,Component lead,元件引线,A conductor on the component used for attachment and electrical connection.,元件上用于装接及电连接的导体。,pcba-background
+pcba-joint,feature,Solder joint,焊点,A local connection formed by solder between specified surfaces.,由焊料在指定表面之间形成的局部连接。,pcba-background
+pcba-bridge,characteristic,Solder bridge,连锡,Unintended solder connecting adjacent conductive features.,在相邻导电特征之间形成的非预期焊料连接。,pcba-background
+pcba-orientation,characteristic,Component orientation,元件方向,The mounted direction of the component relative to the board reference.,装联元件相对于线路板基准的朝向。,pcba-background
+pcba-inspection-result,evidence,Inspection observation,检验观测,A result tied to a specified feature and inspection method.,绑定到指定特征和检验方法的观测结果。,editorial
+pcba-test-result,evidence,Functional test result,功能测试结果,A result for a stated function under known test conditions.,在明确测试条件下获取的指定功能结果。,editorial

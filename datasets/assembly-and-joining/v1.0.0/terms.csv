@@ -1,0 +1,21 @@
+id,category,en,zh,definition_en,definition_zh,source
+join-subassembly,process,Subassembly operation,子装工序,Combining components into a unit intended for later assembly.,将零件组合成供后续装配使用的单元。,join-background
+join-final-assembly,process,Final assembly,总装,Combining units and parts into the intended completed assembly.,将各单元和零件组合成预期的完整装配体。,join-background
+join-ultrasonic,process,Ultrasonic welding,超声波焊接,Joining materials using ultrasonic mechanical vibrations applied at the joint.,在接合处施加超声机械振动，使材料形成连接。,join-background
+join-metal-welding,process,Metal welding,金属焊接,Joining metallic components to form a welded joint.,连接金属部件以形成焊接接头。,join-background
+join-fastening,process,Mechanical fastening,机械紧固,Joining parts with a fastener or mechanical retaining feature.,利用紧固件或机械保持结构连接零件。,join-background
+join-bonding,process,Adhesive bonding,胶接,Joining surfaces by means of an adhesive layer.,通过胶粘剂层将表面连接起来。,join-background
+join-alignment,process,Alignment,对准,Positioning parts relative to one another before or during assembly.,在装配前或装配中确定各零件的相对位置。,join-background
+join-joint-inspection,process,Joint inspection,接头检验,Examining a specified characteristic at one connection.,检查某一连接处的指定特征。,join-background
+join-system-test,process,Assembly functional test,整机功能测试,Checking stated functions on the assembled unit.,对已组装单元进行指定功能检查。,join-background
+join-component,object,Component,零件,An item incorporated into a larger assembly.,装入更大装配体的单件。,join-background
+join-assembly,object,Assembly,装配体,A connected group of components considered as one unit.,作为一个单元考虑的已连接零件组合。,join-background
+join-joint,feature,Joint,接头,The local connection between components.,零件之间的局部连接部位。,join-background
+join-interface,feature,Mating interface,配合界面,The surfaces or boundary brought together in the connection.,连接中相互接合的表面或边界。,join-background
+join-fastener,object,Fastener,紧固件,A separate item used to hold components together mechanically.,机械保持零件结合的独立部件。,join-background
+join-adhesive,material,Adhesive,胶粘剂,Material placed at an interface to create an adhesive bond.,施于界面以形成胶接的材料。,join-background
+join-fixture,tooling,Assembly fixture,装配夹具,A device that locates and holds components during assembly.,在装配过程中定位并保持零件的装置。,join-background
+join-bondline,feature,Bond line,胶层,The adhesive region separating or joining the adherend surfaces.,位于被粘表面之间并形成连接的胶粘剂区域。,join-background
+join-torque,characteristic,Tightening torque,拧紧扭矩,A torque associated with a stated tightening operation or requirement.,同明确拧紧工序或要求关联的力矩。,join-background
+join-joint-result,evidence,Joint-level result,接头级结果,An observation about a specific joint and test method.,关于特定接头及检验方法的观测结果。,editorial
+join-system-result,evidence,System-level result,系统级结果,An observation of the assembled unit as a system.,把装配完成的单元作为系统进行观测的结果。,editorial

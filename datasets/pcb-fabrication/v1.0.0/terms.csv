@@ -1,0 +1,21 @@
+id,category,en,zh,definition_en,definition_zh,source
+pcb-lamination,process,Board lamination,板层压合,Bonding board layer materials into a stack.,将板材各层结合成层叠结构。,pcb-background
+pcb-imaging,process,Circuit imaging,线路图形转移,Transferring a defined circuit pattern to a process layer.,将指定线路图形转移到加工层。,pcb-background
+pcb-etching,process,Copper etching,铜蚀刻,Removing selected copper to define a circuit pattern.,选择性去除铜以形成线路图形。,pcb-background
+pcb-drilling,process,Board drilling,板钻孔,Creating holes in the board at specified locations.,在板指定位置形成孔。,pcb-background
+pcb-hole-plating,process,Hole metallization,孔金属化,Forming conductive material on hole walls in preparation for or as part of interconnection.,在孔壁形成导电材料，以准备或实现层间互连。,pcb-background
+pcb-masking,process,Solder mask application,施加阻焊层,Applying patterned protective material around solderable areas.,在应焊接区域周围施加有图形的保护层。,pcb-background
+pcb-inspection,process,Bare-board inspection,裸板检验,Examining features of the board before component assembly.,检查尚未装联元件的板件特征。,pcb-background
+pcb-bare-board,object,Bare board,裸板,A fabricated circuit board without assembled components.,已制造但未装联元件的线路板。,pcb-background
+pcb-rigid,object,Rigid PCB,刚性 PCB,A circuit board designed as a rigid structure.,按刚性结构设计的线路板。,pcb-background
+pcb-flex,object,Flexible printed circuit,柔性线路板,A printed circuit built to flex where specified.,在指定区域可弯曲的印制线路。,pcb-background
+pcb-rigid-flex,object,Rigid-flex board,软硬结合板,An integrated board with both rigid and flexible regions.,同时集成刚性区和柔性区的线路板。,pcb-background
+pcb-hdi,context,High-density interconnect,高密度互连,"A design and construction approach for dense interconnections, not a layer-count threshold.",针对高密度互连的设计与构造方式，不能只由层数界定。,pcb-background
+pcb-copper,material,Copper foil,铜箔,A thin copper sheet used as conductive material in the board.,用作线路板导电材料的薄铜层。,pcb-background
+pcb-dielectric,material,Dielectric layer material,介质层材料,Insulating material used to separate conductive structures.,用于分隔导电结构的绝缘材料。,pcb-background
+pcb-trace,feature,Trace,导线图形,A patterned conductor connecting locations on a board.,连接线路板各位置的图形化导体。,pcb-background
+pcb-pad,feature,Pad,焊盘,A defined conductive area for connection or attachment.,用于连接或装接的指定导电区域。,pcb-background
+pcb-via,feature,Via,导通孔,A conductive interconnection between board layers.,连接线路板不同层的导电结构。,pcb-background
+pcb-microvia,feature,Microvia,微导通孔,A small interlayer via identified by the applicable construction specification.,按适用构造规范识别的小型层间导通孔。,pcb-background
+pcb-stackup,context,Board stackup,板层叠结构,The ordered arrangement of conductive and insulating layers.,导电层与绝缘层的有序排列。,pcb-background
+pcb-layer-count,characteristic,Layer count,层数,A reported layer count whose counting basis must be explicit.,按明确计数口径报告的层数。,pcb-background

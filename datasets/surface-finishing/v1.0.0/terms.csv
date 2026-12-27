@@ -1,0 +1,21 @@
+id,category,en,zh,definition_en,definition_zh,source
+sf-cleaning,process,Surface cleaning,表面清洁,Removing contaminants before a surface operation.,在表面工序之前去除污染物。,sf-background
+sf-masking,process,Masking,遮蔽,Protecting specified regions from the surface treatment.,保护指定区域不接受表面处理。,sf-background
+sf-abrasive,process,Abrasive blasting,喷砂处理,Propelling abrasive particles against a surface for preparation or texturing.,用高速磨料颗粒处理表面以实现预处理或纹理效果。,sf-background
+sf-polishing,process,Polishing,抛光,"Working a surface to change its finish, typically toward a smoother appearance.",对表面进行加工以改变其状态，通常使外观更平滑。,sf-background
+sf-painting,process,Liquid painting,液体涂装,Applying a liquid coating material to a prepared surface.,在准备好的表面施加液态涂料。,sf-background
+sf-powder,process,Powder coating,粉末涂装,Applying powder that forms a coating upon subsequent treatment.,施加粉末并经后续处理形成涂层。,sf-background
+sf-anodizing,process,Anodizing,阳极氧化,Electrochemically growing an oxide layer from the surface of a material.,通过电化学方式在材料表面生成氧化层。,sf-background
+sf-plating,process,Electroplating,电镀,Depositing material on a surface by an electrically driven process.,利用电驱动过程在表面沉积物质。,sf-background
+sf-marking,process,Laser marking,激光打标,Using a laser to create a local identification mark.,利用激光在局部形成识别标记。,sf-background
+sf-inspection,process,Finish inspection,表面检验,Checking a specified characteristic at a stated location.,在明确位置检查指定表面特征。,sf-background
+sf-substrate,object,Substrate,基材,The underlying material being treated or coated.,接受处理或覆层的底材。,sf-background
+sf-layer,feature,Applied coating,施加涂层,A layer made from material added to a surface.,由施加到表面的材料形成的层。,sf-background
+sf-conversion,feature,Conversion layer,转化层,A surface layer formed by reaction of the underlying material.,由底材表面反应形成的层。,sf-background
+sf-coating-thickness,feature,Coating thickness,涂层厚度,Local thickness of the specified added layer.,指定外加涂层的局部厚度。,sf-background
+sf-roughness,characteristic,Surface roughness,表面粗糙度,A texture characteristic that requires a specified metric and measurement conditions.,需要注明参数和测量条件的表面纹理特征。,sf-background
+sf-color,characteristic,Surface color,表面颜色,A color description associated with a stated observation setup.,与明确观察条件关联的颜色描述。,sf-background
+sf-gloss,characteristic,Gloss,光泽,A surface appearance characteristic linked to specular reflection.,与镜面反射相关的表面外观特征。,sf-background
+sf-coverage,feature,Coating coverage,涂层覆盖区,The regions to which a coating was applied or was specified to apply.,已施加涂层或规定应覆盖的区域。,sf-background
+sf-finish-callout,evidence,Finish requirement,表面要求,A specification of the requested finish rather than proof of its attainment.,所要求的表面状态，不是达到该状态的证据。,editorial
+sf-finish-result,evidence,Finish observation,表面观测,A recorded result for one characteristic and inspection condition.,针对某一表面特征及检验条件记录的观测结果。,editorial

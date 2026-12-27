@@ -1,0 +1,21 @@
+id,category,en,zh,definition_en,definition_zh,source
+ch-cutting,process,Wire cutting,导线裁切,Separating wire stock into specified pieces.,将导线来料裁切成指定料段。,ch-background
+ch-stripping,process,Insulation stripping,剥线,Removing insulation locally to expose a conductor end.,局部移除绝缘层以露出导体端部。,ch-background
+ch-crimping,process,Terminal crimping,端子压接,Deforming a terminal around a conductor to make a connection.,使端子围绕导体变形并形成连接。,ch-background
+ch-insertion,process,Terminal insertion,端子插装,Seating the terminated wire in its assigned housing cavity.,将已装端子的导线装入规定的壳体穴位。,ch-background
+ch-overmold,process,Connector overmolding,接头包胶,Molding material over a prepared connection or interface.,在预制连接或界面上包覆成型材料。,ch-background
+ch-bundling,process,Bundling,束线,Grouping wires and securing their route as recorded.,按记录的路径将导线成组固定。,ch-background
+ch-continuity,process,Continuity test,导通测试,Checking for an electrical path between named points.,检查指定点之间是否存在电通路。,ch-background
+ch-pull-test,process,Pull test,拉脱试验,Applying a pull to assess a stated connection against documented criteria.,通过施加拉力按明确标准评价指定连接。,ch-background
+ch-conductor,material,Conductor,导体,The electrically conductive portion of a wire.,导线中承担导电功能的部分。,ch-background
+ch-insulation,material,Insulation,绝缘层,Electrical insulation covering a conductor.,包覆导体的电绝缘材料。,ch-background
+ch-terminal,object,Terminal,端子,A contact component attached to a conductor for connection.,附接于导体以实现连接的接触件。,ch-background
+ch-housing,object,Connector housing,连接器壳体,The body that locates and supports contacts.,用于定位和支承接触件的壳体。,ch-background
+ch-crimp-tool,tooling,Crimp tool,压接工具,A tool that forms the terminal around the conductor.,使端子围绕导体成形的工具。,ch-background
+ch-crimp-zone,feature,Conductor crimp,导体压接区,The part of a terminal formed around conductor material.,端子围绕导体材料形成的区域。,ch-background
+ch-seal,feature,Connector seal,连接器密封件,An element used to close a stated path at the connector.,用于封闭连接器某条指定路径的元件。,ch-background
+ch-relief,feature,Strain relief,应力缓解结构,A feature used to transfer mechanical strain away from the connection.,用于把机械应变从连接处转移出去的结构。,ch-background
+ch-pinout,context,Pin assignment,针脚定义,The documented association between contacts and circuits.,触点与电路之间的文件化对应关系。,ch-background
+ch-wire-length,characteristic,Wire length,导线长度,The length measured or specified between stated endpoints.,在明确端点之间测量或规定的长度。,ch-background
+ch-continuity-result,evidence,Continuity result,导通结果,A result of checking an electrical path between named points.,检测指定点之间电通路得到的结果。,editorial
+ch-retention-result,evidence,Retention result,保持力结果,A mechanical observation under a stated retention test method.,在所述保持力检验方法下得到的机械观测。,editorial
