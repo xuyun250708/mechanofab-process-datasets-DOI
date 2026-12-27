@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Illustrative injection molding annotation record v1.0.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "kind", "title_en", "title_zh", "steps", "lesson_en", "lesson_zh"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^im-ex-[0-9]{2}$"},
+    "kind": {"enum": ["illustrative", "counterexample"]},
+    "title_en": {"$ref": "#/$defs/text"},
+    "title_zh": {"$ref": "#/$defs/text"},
+    "lesson_en": {"$ref": "#/$defs/text"},
+    "lesson_zh": {"$ref": "#/$defs/text"},
+    "steps": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "term_id", "object", "materials"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^s[1-9][0-9]*$"},
+          "term_id": {"$ref": "#/$defs/term_id"},
+          "object": {"enum": ["tool", "part", "tool_and_trial_part"]},
+          "materials": {
+            "type": "array",
+            "items": {
+              "type": "object", "additionalProperties": false, "required": ["term_id", "en", "zh"],
+              "properties": {
+                "term_id": {"enum": ["im-tool-material", "im-resin", "im-part-insert"]},
+                "en": {"$ref": "#/$defs/text"}, "zh": {"$ref": "#/$defs/text"}
+              }
+            }
+          },
+          "claim": {
+            "type": "object", "additionalProperties": false, "required": ["term_id", "status"],
+            "properties": {"term_id": {"const": "im-design-tolerance"}, "status": {"const": "requirement_only"}}
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "text": {"type": "string", "minLength": 1},
+    "term_id": {"type": "string", "pattern": "^im-[a-z]+(?:-[a-z]+)*$"}
+  }
+}
