@@ -1,0 +1,29 @@
+id,category,en,zh,definition_en,definition_zh,reference
+im-thermoplastic,process,Thermoplastic injection molding,热塑性塑料注塑,Shaping a thermoplastic by injecting its melt into a mold and ejecting the part after it has cooled sufficiently.,将热塑性塑料熔体注入模具并在制件充分冷却后顶出。,ref-process
+im-tool-design,process,Injection mold design,注塑模具设计,Planning the tool geometry and systems that form and release the part.,规划形成制件并使其能够脱模的工装结构与系统。,ref-dfm
+im-toolmaking,process,Injection mold manufacture,注塑模具制造,Fabrication and assembly of the tooling used for molding.,制作并装配用于注塑成型的工装。,ref-dfm
+im-trial,process,Mold trial,试模,Running a mold to observe its behavior and obtain molding samples for evaluation.,运行模具以观察其工作状态并获得待评价的注塑样件。,ref-dfm
+im-insert-molding,process,Insert molding,嵌件注塑,Molding polymer around or against a component placed in the mold before injection.,注射前将部件放入模具并使塑料在部件周围或表面成型。,ref-process
+im-overmolding,process,Overmolding,包胶成型,Molding a material over part or all of a pre-existing substrate.,在已有基材的部分或全部表面上再成型一层材料。,ref-process
+im-two-shot,process,Two-shot injection molding,双色／双料注塑,Using two successive injections in one coordinated molding sequence to make one part.,在同一协调成型流程中先后进行两次注射以形成一个制件。,ref-process
+im-inspection,process,Part inspection,制件检验,Checking selected characteristics of a part against stated criteria.,按明确的判定依据检查制件的指定特征。,ref-dfm
+im-mold,tooling,Injection mold,注塑模具,Tool whose forming surfaces shape the polymer during injection molding.,通过成型表面赋予塑料制件形状的工装。,ref-process
+im-cavity,tooling,Mold cavity,模腔,Forming space within the closed tool that is filled to produce a molded part.,合模后由塑料填充以形成制件的成型空间。,ref-process
+im-core,tooling,Mold core,型芯,Tool feature that forms an internal or recessed surface of a molded part.,在制件上形成内部或凹入表面的模具结构。,ref-process
+im-cavity-count,tooling,Number of cavities,型腔数,Count of part-forming cavities in the tool; not the number of acceptable parts produced.,模具内制件成型腔的数量；不是合格品的产出数量。,ref-process
+im-parting-line,tooling,Parting line,分型线,Trace on the part corresponding to where mold sections meet and separate.,模具相接并分开的位置在制件上对应的线迹。,ref-dfm
+im-runner,tooling,Runner,分流道,Passage that carries melt toward one or more gates.,将熔体输送至一个或多个浇口的通道。,ref-process
+im-gate,tooling,Gate,浇口,Opening through which melt enters a forming cavity.,熔体进入成型腔的开口。,ref-dfm
+im-vent,tooling,Mold vent,模具排气口,Path through which gas can leave the mold during filling.,充模过程中气体可离开模腔的通道。,ref-process
+im-ejection,process,Ejection,顶出,Removing the molded part from the opened mold using an ejection mechanism.,利用顶出机构使制件脱离已打开的模具。,ref-process
+im-resin,material,Thermoplastic resin,热塑性塑料原料,Polymer feedstock that becomes the molded material in the annotated step.,在所标注工序中形成注塑制件材料的聚合物原料。,ref-process
+im-tool-material,material,Mold material,模具材料,Material used to make the mold or its tooling components; not the polymer in the part.,用于制造模具或模具零件的材料；不是制件中的塑料。,ref-process
+im-part-insert,material,Part insert,制件嵌件,Preformed component incorporated into the molded article; separate from an insert that stays in the tool.,并入注塑制件的预成型部件；区别于留在模具中的镶件。,ref-process
+im-draft,characteristic,Draft angle,脱模斜度,Angle of taper relative to the direction in which the part is withdrawn from the tool.,制件表面相对于脱模方向的倾斜角。,ref-dfm
+im-wall,characteristic,Wall thickness,壁厚,Local distance between the opposing surfaces of a part wall.,制件壁相对两侧表面之间的局部厚度。,ref-dfm
+im-shrinkage,characteristic,Molding shrinkage,成型收缩,Reduction in dimensions as the molded material cools and stabilizes; the comparison basis must be stated for numerical data.,注塑材料冷却并趋于稳定时尺寸的缩减；记录数值需说明比较基准。,ref-process
+im-clamp,characteristic,Clamping force,锁模力,Force holding the tool closed during molding; distinguish a machine rating from a process observation.,注塑时保持模具闭合的力；应区分设备额定值与现场观测值。,ref-process
+im-shot,characteristic,Shot size,射胶量,Amount of material associated with one injection; record whether the expression is mass or volume and its basis.,与一次注射对应的物料量；应标明按质量还是体积表示以及所用基准。,ref-process
+im-design-tolerance,characteristic,Design tolerance,设计公差,Permitted variation for a specified dimension or characteristic; a requirement rather than a test result.,指定尺寸或特征所允许的变动范围；属于要求而非检测结果。,ref-dfm
+im-measured-deviation,characteristic,Measured deviation,实测偏差,Difference between an observed value and a stated reference for the same characteristic.,同一特征的观测值与明确基准值之差。,ref-editorial
+im-equipment-rating,characteristic,Equipment rating,设备额定值,Value specified for a machine under stated conditions; not proof of a part outcome.,给定条件下为设备规定的数值；不能作为制件结果的证据。,ref-editorial
