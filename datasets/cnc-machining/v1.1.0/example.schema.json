@@ -1,1 +1,112 @@
-ewogICIkc2NoZW1hIjogImh0dHBzOi8vanNvbi1zY2hlbWEub3JnL2RyYWZ0LzIwMjAtMTIvc2NoZW1hIiwKICAidGl0bGUiOiAiSWxsdXN0cmF0aXZlIG1hbnVmYWN0dXJpbmcgYW5ub3RhdGlvbiIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAiYWRkaXRpb25hbFByb3BlcnRpZXMiOiBmYWxzZSwKICAicmVxdWlyZWQiOiBbCiAgICAiaWQiLAogICAgImtpbmQiLAogICAgInRpdGxlX2VuIiwKICAgICJ0aXRsZV96aCIsCiAgICAic3RlcHMiLAogICAgImxlc3Nvbl9lbiIsCiAgICAibGVzc29uX3poIgogIF0sCiAgInByb3BlcnRpZXMiOiB7CiAgICAiaWQiOiB7CiAgICAgICJ0eXBlIjogInN0cmluZyIsCiAgICAgICJwYXR0ZXJuIjogIl5jbmMtZXgtWzAtOV17Mn0kIgogICAgfSwKICAgICJraW5kIjogewogICAgICAiZW51bSI6IFsKICAgICAgICAiaWxsdXN0cmF0aXZlIiwKICAgICAgICAiY291bnRlcmV4YW1wbGUiCiAgICAgIF0KICAgIH0sCiAgICAidGl0bGVfZW4iOiB7CiAgICAgICIkcmVmIjogIiMvJGRlZnMvdGV4dCIKICAgIH0sCiAgICAidGl0bGVfemgiOiB7CiAgICAgICIkcmVmIjogIiMvJGRlZnMvdGV4dCIKICAgIH0sCiAgICAibGVzc29uX2VuIjogewogICAgICAiJHJlZiI6ICIjLyRkZWZzL3RleHQiCiAgICB9LAogICAgImxlc3Nvbl96aCI6IHsKICAgICAgIiRyZWYiOiAiIy8kZGVmcy90ZXh0IgogICAgfSwKICAgICJzdGVwcyI6IHsKICAgICAgInR5cGUiOiAiYXJyYXkiLAogICAgICAibWluSXRlbXMiOiAxLAogICAgICAiaXRlbXMiOiB7CiAgICAgICAgInR5cGUiOiAib2JqZWN0IiwKICAgICAgICAiYWRkaXRpb25hbFByb3BlcnRpZXMiOiBmYWxzZSwKICAgICAgICAicmVxdWlyZWQiOiBbCiAgICAgICAgICAidGVybV9pZCIsCiAgICAgICAgICAib2JqZWN0X2VuIiwKICAgICAgICAgICJvYmplY3RfemgiCiAgICAgICAgXSwKICAgICAgICAicHJvcGVydGllcyI6IHsKICAgICAgICAgICJ0ZXJtX2lkIjogewogICAgICAgICAgICAiJHJlZiI6ICIjLyRkZWZzL3Byb2Nlc3NfaWQiCiAgICAgICAgICB9LAogICAgICAgICAgIm9iamVjdF9lbiI6IHsKICAgICAgICAgICAgIiRyZWYiOiAiIy8kZGVmcy90ZXh0IgogICAgICAgICAgfSwKICAgICAgICAgICJvYmplY3RfemgiOiB7CiAgICAgICAgICAgICIkcmVmIjogIiMvJGRlZnMvdGV4dCIKICAgICAgICAgIH0sCiAgICAgICAgICAiZXZpZGVuY2Vfa2luZCI6IHsKICAgICAgICAgICAgImVudW0iOiBbCiAgICAgICAgICAgICAgImRlc2lnbl9yZXF1aXJlbWVudCIsCiAgICAgICAgICAgICAgInByb2Nlc3Nfc2V0dGluZyIKICAgICAgICAgICAgXQogICAgICAgICAgfSwKICAgICAgICAgICJtYXRlcmlhbHMiOiB7CiAgICAgICAgICAgICJ0eXBlIjogImFycmF5IiwKICAgICAgICAgICAgIml0ZW1zIjogewogICAgICAgICAgICAgICJ0eXBlIjogIm9iamVjdCIsCiAgICAgICAgICAgICAgImFkZGl0aW9uYWxQcm9wZXJ0aWVzIjogZmFsc2UsCiAgICAgICAgICAgICAgInJlcXVpcmVkIjogWwogICAgICAgICAgICAgICAgInRlcm1faWQiLAogICAgICAgICAgICAgICAgInJvbGUiCiAgICAgICAgICAgICAgXSwKICAgICAgICAgICAgICAicHJvcGVydGllcyI6IHsKICAgICAgICAgICAgICAgICJ0ZXJtX2lkIjogewogICAgICAgICAgICAgICAgICAiJHJlZiI6ICIjLyRkZWZzL21hdGVyaWFsX2lkIgogICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICJyb2xlIjogewogICAgICAgICAgICAgICAgICAiZW51bSI6IFsKICAgICAgICAgICAgICAgICAgICAidG9vbF9tYXRlcmlhbCIsCiAgICAgICAgICAgICAgICAgICAgInBhcnRfbWF0ZXJpYWwiCiAgICAgICAgICAgICAgICAgIF0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgIH0KICAgICAgICB9CiAgICAgIH0KICAgIH0KICB9LAogICIkZGVmcyI6IHsKICAgICJ0ZXh0IjogewogICAgICAidHlwZSI6ICJzdHJpbmciLAogICAgICAibWluTGVuZ3RoIjogMQogICAgfSwKICAgICJwcm9jZXNzX2lkIjogewogICAgICAiZW51bSI6IFsKICAgICAgICAiY25jLWZhY2luZyIsCiAgICAgICAgImNuYy1maW5pc2hpbmciLAogICAgICAgICJjbmMtZml2ZS1heGlzIiwKICAgICAgICAiY25jLW1pbGxpbmciLAogICAgICAgICJjbmMtcm91Z2hpbmciLAogICAgICAgICJjbmMtdGhyZWUtYXhpcyIsCiAgICAgICAgImNuYy10dXJuLW1pbGwiLAogICAgICAgICJjbmMtdHVybmluZyIKICAgICAgXQogICAgfSwKICAgICJtYXRlcmlhbF9pZCI6IHsKICAgICAgImNvbnN0IjogIl9fbm9fbWF0ZXJpYWxfdGVybXNfXyIKICAgIH0KICB9Cn0K
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Illustrative manufacturing annotation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "kind",
+    "title_en",
+    "title_zh",
+    "steps",
+    "lesson_en",
+    "lesson_zh"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^cnc-ex-[0-9]{2}$"
+    },
+    "kind": {
+      "enum": [
+        "illustrative",
+        "counterexample"
+      ]
+    },
+    "title_en": {
+      "$ref": "#/$defs/text"
+    },
+    "title_zh": {
+      "$ref": "#/$defs/text"
+    },
+    "lesson_en": {
+      "$ref": "#/$defs/text"
+    },
+    "lesson_zh": {
+      "$ref": "#/$defs/text"
+    },
+    "steps": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "term_id",
+          "object_en",
+          "object_zh"
+        ],
+        "properties": {
+          "term_id": {
+            "$ref": "#/$defs/process_id"
+          },
+          "object_en": {
+            "$ref": "#/$defs/text"
+          },
+          "object_zh": {
+            "$ref": "#/$defs/text"
+          },
+          "evidence_kind": {
+            "enum": [
+              "design_requirement",
+              "process_setting"
+            ]
+          },
+          "materials": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "term_id",
+                "role"
+              ],
+              "properties": {
+                "term_id": {
+                  "$ref": "#/$defs/material_id"
+                },
+                "role": {
+                  "enum": [
+                    "tool_material",
+                    "part_material"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "process_id": {
+      "enum": [
+        "cnc-facing",
+        "cnc-finishing",
+        "cnc-five-axis",
+        "cnc-milling",
+        "cnc-roughing",
+        "cnc-three-axis",
+        "cnc-turn-mill",
+        "cnc-turning"
+      ]
+    },
+    "material_id": {
+      "const": "__no_material_terms__"
+    }
+  }
+}

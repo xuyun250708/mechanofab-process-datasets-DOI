@@ -1,1 +1,9 @@
-IyBCYWNrZ3JvdW5kIHJlZmVyZW5jZXMgLyDog4zmma/lj4LogIMKClRoZXNlIGxpbmtzIGFyZSB1c2VkIHRvIGNoZWNrIGNvbmNlcHRzLiBObyBleHRlcm5hbCB0ZXh0LCBmaWd1cmVzLCB0YWJsZXMgb3IgbnVtZXJpY2FsIHJlY29tbWVuZGF0aW9ucyBhcmUgaW5jbHVkZWQuIC8g5LuF55So5LqO5qC45a+55qaC5b+177yM5LiN6L2s6L295Y6f5paH44CB5Zu+6KGo5oiW5pWw5YC85bu66K6u44CCCgp8IFJlZmVyZW5jZSBJRCB8IFNvdXJjZSB8IFNjb3BlIHwKfC0tLXwtLS18LS0tfAp8IGBzaGVldGAgfCBbU2hlZXQgbWV0YWxdKGh0dHBzOi8vZW4ud2lraXBlZGlhLm9yZy93aWtpL1NoZWV0X21ldGFsKSB8IOadv+adkOadpeaWmeOAgeWIh+WJsuS4juWGsuWtlOeahOWfuuacrOamguW/teOAgiB8CnwgYGJlbmRgIHwgW0JlbmRpbmddKGh0dHBzOi8vZW4ud2lraXBlZGlhLm9yZy93aWtpL0JlbmRpbmdfKG1ldGFsd29ya2luZykpIHwg5oqY5byv44CB5Zue5by55ZKM5bGV5byA55qE5Z+65pys5qaC5b+144CCIHwKfCBgZWRpdG9yaWFsYCB8IOacrOaJueWOn+WIm+agh+azqOe6puWumiB8IOWmguS9leagh+azqOWvueixoeS4juivgeaNruexu+WIq++8m+S4jeetieWQjOS6juihjOS4muagh+WHhuOAgiB8Cg==
+# Background references / 背景参考
+
+These links are used to check concepts. No external text, figures, tables or numerical recommendations are included. / 仅用于核对概念，不转载原文、图表或数值建议。
+
+| Reference ID | Source | Scope |
+|---|---|---|
+| `sheet` | [Sheet metal](https://en.wikipedia.org/wiki/Sheet_metal) | 板材来料、切割与冲孔的基本概念。 |
+| `bend` | [Bending](https://en.wikipedia.org/wiki/Bending_(metalworking)) | 折弯、回弹和展开的基本概念。 |
+| `editorial` | 本批原创标注约定 | 如何标注对象与证据类别；不等同于行业标准。 |

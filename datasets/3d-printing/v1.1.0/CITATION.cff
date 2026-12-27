@@ -1,1 +1,10 @@
-Y2ZmLXZlcnNpb246IDEuMi4wCm1lc3NhZ2U6ICdQbGVhc2UgY2l0ZSB0aGlzIFplbm9kbyB2ZXJzaW9uIERPSSB3aGVuIHVzaW5nIHRoZSBkYXRhc2V0LicKdHlwZTogZGF0YXNldAp0aXRsZTogIjNEIFByaW50aW5nOiBCaWxpbmd1YWwgVm9jYWJ1bGFyeSBhbmQgUHJvY2VzcyBBbm5vdGF0aW9uIEd1aWRlIgphdXRob3JzOgogIC0gbmFtZTogTWVjaGFub0ZhYgp2ZXJzaW9uOiAnMS4xLjAnCmRvaTogJzEwLjUyODEvemVub2RvLjI1Njg2MDUwJwp1cmw6ICdodHRwczovL2RvaS5vcmcvMTAuNTI4MS96ZW5vZG8uMjU2ODYwNTAnCmxpY2Vuc2U6IENDLUJZLTQuMAo=
+cff-version: 1.2.0
+message: 'Please cite this Zenodo version DOI when using the dataset.'
+type: dataset
+title: "3D Printing: Bilingual Vocabulary and Process Annotation Guide"
+authors:
+  - name: MechanoFab
+version: '1.1.0'
+doi: '10.5281/zenodo.25686050'
+url: 'https://doi.org/10.5281/zenodo.25686050'
+license: CC-BY-4.0

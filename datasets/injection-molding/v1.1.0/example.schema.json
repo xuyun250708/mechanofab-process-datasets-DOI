@@ -1,1 +1,131 @@
-ewogICIkc2NoZW1hIjogImh0dHBzOi8vanNvbi1zY2hlbWEub3JnL2RyYWZ0LzIwMjAtMTIvc2NoZW1hIiwKICAidGl0bGUiOiAiSWxsdXN0cmF0aXZlIGluamVjdGlvbiBtb2xkaW5nIGFubm90YXRpb24gcmVjb3JkIHYxLjAuMCIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAiYWRkaXRpb25hbFByb3BlcnRpZXMiOiBmYWxzZSwKICAicmVxdWlyZWQiOiBbCiAgICAiaWQiLAogICAgImtpbmQiLAogICAgInRpdGxlX2VuIiwKICAgICJ0aXRsZV96aCIsCiAgICAic3RlcHMiLAogICAgImxlc3Nvbl9lbiIsCiAgICAibGVzc29uX3poIgogIF0sCiAgInByb3BlcnRpZXMiOiB7CiAgICAiaWQiOiB7CiAgICAgICJ0eXBlIjogInN0cmluZyIsCiAgICAgICJwYXR0ZXJuIjogIl5pbS1leC1bMC05XXsyfSQiCiAgICB9LAogICAgImtpbmQiOiB7CiAgICAgICJlbnVtIjogWwogICAgICAgICJpbGx1c3RyYXRpdmUiLAogICAgICAgICJjb3VudGVyZXhhbXBsZSIKICAgICAgXQogICAgfSwKICAgICJ0aXRsZV9lbiI6IHsKICAgICAgIiRyZWYiOiAiIy8kZGVmcy90ZXh0IgogICAgfSwKICAgICJ0aXRsZV96aCI6IHsKICAgICAgIiRyZWYiOiAiIy8kZGVmcy90ZXh0IgogICAgfSwKICAgICJsZXNzb25fZW4iOiB7CiAgICAgICIkcmVmIjogIiMvJGRlZnMvdGV4dCIKICAgIH0sCiAgICAibGVzc29uX3poIjogewogICAgICAiJHJlZiI6ICIjLyRkZWZzL3RleHQiCiAgICB9LAogICAgInN0ZXBzIjogewogICAgICAidHlwZSI6ICJhcnJheSIsCiAgICAgICJtaW5JdGVtcyI6IDEsCiAgICAgICJpdGVtcyI6IHsKICAgICAgICAidHlwZSI6ICJvYmplY3QiLAogICAgICAgICJhZGRpdGlvbmFsUHJvcGVydGllcyI6IGZhbHNlLAogICAgICAgICJyZXF1aXJlZCI6IFsKICAgICAgICAgICJpZCIsCiAgICAgICAgICAidGVybV9pZCIsCiAgICAgICAgICAib2JqZWN0IiwKICAgICAgICAgICJtYXRlcmlhbHMiCiAgICAgICAgXSwKICAgICAgICAicHJvcGVydGllcyI6IHsKICAgICAgICAgICJpZCI6IHsKICAgICAgICAgICAgInR5cGUiOiAic3RyaW5nIiwKICAgICAgICAgICAgInBhdHRlcm4iOiAiXnNbMS05XVswLTldKiQiCiAgICAgICAgICB9LAogICAgICAgICAgInRlcm1faWQiOiB7CiAgICAgICAgICAgICIkcmVmIjogIiMvJGRlZnMvdGVybV9pZCIKICAgICAgICAgIH0sCiAgICAgICAgICAib2JqZWN0IjogewogICAgICAgICAgICAiZW51bSI6IFsKICAgICAgICAgICAgICAidG9vbCIsCiAgICAgICAgICAgICAgInBhcnQiLAogICAgICAgICAgICAgICJ0b29sX2FuZF90cmlhbF9wYXJ0IgogICAgICAgICAgICBdCiAgICAgICAgICB9LAogICAgICAgICAgIm1hdGVyaWFscyI6IHsKICAgICAgICAgICAgInR5cGUiOiAiYXJyYXkiLAogICAgICAgICAgICAiaXRlbXMiOiB7CiAgICAgICAgICAgICAgInR5cGUiOiAib2JqZWN0IiwKICAgICAgICAgICAgICAiYWRkaXRpb25hbFByb3BlcnRpZXMiOiBmYWxzZSwKICAgICAgICAgICAgICAicmVxdWlyZWQiOiBbCiAgICAgICAgICAgICAgICAidGVybV9pZCIsCiAgICAgICAgICAgICAgICAiZW4iLAogICAgICAgICAgICAgICAgInpoIgogICAgICAgICAgICAgIF0sCiAgICAgICAgICAgICAgInByb3BlcnRpZXMiOiB7CiAgICAgICAgICAgICAgICAidGVybV9pZCI6IHsKICAgICAgICAgICAgICAgICAgImVudW0iOiBbCiAgICAgICAgICAgICAgICAgICAgImltLXBhcnQtaW5zZXJ0IiwKICAgICAgICAgICAgICAgICAgICAiaW0tcmVzaW4iLAogICAgICAgICAgICAgICAgICAgICJpbS10b29sLW1hdGVyaWFsIgogICAgICAgICAgICAgICAgICBdCiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgImVuIjogewogICAgICAgICAgICAgICAgICAiJHJlZiI6ICIjLyRkZWZzL3RleHQiCiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgInpoIjogewogICAgICAgICAgICAgICAgICAiJHJlZiI6ICIjLyRkZWZzL3RleHQiCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICB9LAogICAgICAgICAgImNsYWltIjogewogICAgICAgICAgICAidHlwZSI6ICJvYmplY3QiLAogICAgICAgICAgICAiYWRkaXRpb25hbFByb3BlcnRpZXMiOiBmYWxzZSwKICAgICAgICAgICAgInJlcXVpcmVkIjogWwogICAgICAgICAgICAgICJ0ZXJtX2lkIiwKICAgICAgICAgICAgICAic3RhdHVzIgogICAgICAgICAgICBdLAogICAgICAgICAgICAicHJvcGVydGllcyI6IHsKICAgICAgICAgICAgICAidGVybV9pZCI6IHsKICAgICAgICAgICAgICAgICJjb25zdCI6ICJpbS1kZXNpZ24tdG9sZXJhbmNlIgogICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgInN0YXR1cyI6IHsKICAgICAgICAgICAgICAgICJjb25zdCI6ICJyZXF1aXJlbWVudF9vbmx5IgogICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgfQogICAgICAgIH0KICAgICAgfQogICAgfQogIH0sCiAgIiRkZWZzIjogewogICAgInRleHQiOiB7CiAgICAgICJ0eXBlIjogInN0cmluZyIsCiAgICAgICJtaW5MZW5ndGgiOiAxCiAgICB9LAogICAgInRlcm1faWQiOiB7CiAgICAgICJlbnVtIjogWwogICAgICAgICJpbS1lamVjdGlvbiIsCiAgICAgICAgImltLWluc2VydC1tb2xkaW5nIiwKICAgICAgICAiaW0taW5zcGVjdGlvbiIsCiAgICAgICAgImltLW92ZXJtb2xkaW5nIiwKICAgICAgICAiaW0tdGhlcm1vcGxhc3RpYyIsCiAgICAgICAgImltLXRvb2wtZGVzaWduIiwKICAgICAgICAiaW0tdG9vbG1ha2luZyIsCiAgICAgICAgImltLXRyaWFsIiwKICAgICAgICAiaW0tdHdvLXNob3QiCiAgICAgIF0KICAgIH0KICB9Cn0K
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Illustrative injection molding annotation record v1.0.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "kind",
+    "title_en",
+    "title_zh",
+    "steps",
+    "lesson_en",
+    "lesson_zh"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^im-ex-[0-9]{2}$"
+    },
+    "kind": {
+      "enum": [
+        "illustrative",
+        "counterexample"
+      ]
+    },
+    "title_en": {
+      "$ref": "#/$defs/text"
+    },
+    "title_zh": {
+      "$ref": "#/$defs/text"
+    },
+    "lesson_en": {
+      "$ref": "#/$defs/text"
+    },
+    "lesson_zh": {
+      "$ref": "#/$defs/text"
+    },
+    "steps": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "term_id",
+          "object",
+          "materials"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^s[1-9][0-9]*$"
+          },
+          "term_id": {
+            "$ref": "#/$defs/term_id"
+          },
+          "object": {
+            "enum": [
+              "tool",
+              "part",
+              "tool_and_trial_part"
+            ]
+          },
+          "materials": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "term_id",
+                "en",
+                "zh"
+              ],
+              "properties": {
+                "term_id": {
+                  "enum": [
+                    "im-part-insert",
+                    "im-resin",
+                    "im-tool-material"
+                  ]
+                },
+                "en": {
+                  "$ref": "#/$defs/text"
+                },
+                "zh": {
+                  "$ref": "#/$defs/text"
+                }
+              }
+            }
+          },
+          "claim": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "term_id",
+              "status"
+            ],
+            "properties": {
+              "term_id": {
+                "const": "im-design-tolerance"
+              },
+              "status": {
+                "const": "requirement_only"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "term_id": {
+      "enum": [
+        "im-ejection",
+        "im-insert-molding",
+        "im-inspection",
+        "im-overmolding",
+        "im-thermoplastic",
+        "im-tool-design",
+        "im-toolmaking",
+        "im-trial",
+        "im-two-shot"
+      ]
+    }
+  }
+}

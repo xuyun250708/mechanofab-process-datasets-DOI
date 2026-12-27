@@ -1,1 +1,8 @@
-IyBCYWNrZ3JvdW5kIHJlZmVyZW5jZXMgLyDog4zmma/lj4LogIMKClRoZXNlIGxpbmtzIGFyZSB1c2VkIHRvIGNoZWNrIGNvbmNlcHRzLiBObyBleHRlcm5hbCB0ZXh0LCBmaWd1cmVzLCB0YWJsZXMgb3IgbnVtZXJpY2FsIHJlY29tbWVuZGF0aW9ucyBhcmUgaW5jbHVkZWQuIC8g5LuF55So5LqO5qC45a+55qaC5b+177yM5LiN6L2s6L295Y6f5paH44CB5Zu+6KGo5oiW5pWw5YC85bu66K6u44CCCgp8IFJlZmVyZW5jZSBJRCB8IFNvdXJjZSB8IFNjb3BlIHwKfC0tLXwtLS18LS0tfAp8IGBjYXN0aW5nYCB8IFtVcmV0aGFuZSBjYXN0aW5nXShodHRwczovL2VuLndpa2lwZWRpYS5vcmcvd2lraS9VcmV0aGFuZV9jYXN0aW5nKSDCtyBbRmljdGl2OiBVcmV0aGFuZSBDYXN0aW5nIHZzLiBJbmplY3Rpb24gTW9sZGluZ10oaHR0cHM6Ly93d3cuZmljdGl2LmNvbS9hcnRpY2xlcy91cmV0aGFuZS1jYXN0aW5nLXZzLWluamVjdGlvbi1tb2xkaW5nKSB8IOehheiDtui9r+aooea1h+azqOS4juadkOaWmeinkuiJsu+8m+S4jeW8leeUqOadkOaWmeiDveWKm+aIlua1geeoi+aVsOWAvOOAgiB8CnwgYGVkaXRvcmlhbGAgfCDmnKzmibnljp/liJvmoIfms6jnuqblrpogfCDlpoLkvZXmoIfms6jlr7nosaHkuI7or4Hmja7nsbvliKvvvJvkuI3nrYnlkIzkuo7ooYzkuJrmoIflh4bjgIIgfAo=
+# Background references / 背景参考
+
+These links are used to check concepts. No external text, figures, tables or numerical recommendations are included. / 仅用于核对概念，不转载原文、图表或数值建议。
+
+| Reference ID | Source | Scope |
+|---|---|---|
+| `casting` | [Urethane casting](https://en.wikipedia.org/wiki/Urethane_casting) · [Fictiv: Urethane Casting vs. Injection Molding](https://www.fictiv.com/articles/urethane-casting-vs-injection-molding) | 硅胶软模浇注与材料角色；不引用材料能力或流程数值。 |
+| `editorial` | 本批原创标注约定 | 如何标注对象与证据类别；不等同于行业标准。 |

@@ -1,1 +1,8 @@
-IyBCYWNrZ3JvdW5kIHJlZmVyZW5jZXMgLyDog4zmma/lj4LogIMKClRoZXNlIGxpbmtzIGFyZSB1c2VkIHRvIGNoZWNrIGNvbmNlcHRzLiBObyBleHRlcm5hbCB0ZXh0LCBmaWd1cmVzLCB0YWJsZXMgb3IgbnVtZXJpY2FsIHJlY29tbWVuZGF0aW9ucyBhcmUgaW5jbHVkZWQuIC8g5LuF55So5LqO5qC45a+55qaC5b+177yM5LiN6L2s6L295Y6f5paH44CB5Zu+6KGo5oiW5pWw5YC85bu66K6u44CCCgp8IFJlZmVyZW5jZSBJRCB8IFNvdXJjZSB8IFNjb3BlIHwKfC0tLXwtLS18LS0tfAp8IGBzaWwtYmFja2dyb3VuZGAgfCBbU2lsaWNvbmUgcnViYmVyXShodHRwczovL2VuLndpa2lwZWRpYS5vcmcvd2lraS9TaWxpY29uZV9ydWJiZXIpIMK3IFtDb21wcmVzc2lvbiBtb2xkaW5nXShodHRwczovL2VuLndpa2lwZWRpYS5vcmcvd2lraS9Db21wcmVzc2lvbl9tb2xkaW5nKSB8IENvbmNlcHQgcmVmZXJlbmNlcyBvbmx5IC8g5LuF5L2c5qaC5b+15qC45a+5IHwKfCBgZWRpdG9yaWFsYCB8IE1lY2hhbm9GYWIgb3JpZ2luYWwgYW5ub3RhdGlvbiBjb252ZW50aW9ucyAvIOacrOaVsOaNrumbhuWOn+WIm+agh+azqOe6puWumiB8IENvbmNlcHQgcmVmZXJlbmNlcyBvbmx5IC8g5LuF5L2c5qaC5b+15qC45a+5IHwK
+# Background references / 背景参考
+
+These links are used to check concepts. No external text, figures, tables or numerical recommendations are included. / 仅用于核对概念，不转载原文、图表或数值建议。
+
+| Reference ID | Source | Scope |
+|---|---|---|
+| `sil-background` | [Silicone rubber](https://en.wikipedia.org/wiki/Silicone_rubber) · [Compression molding](https://en.wikipedia.org/wiki/Compression_molding) | Concept references only / 仅作概念核对 |
+| `editorial` | MechanoFab original annotation conventions / 本数据集原创标注约定 | Concept references only / 仅作概念核对 |

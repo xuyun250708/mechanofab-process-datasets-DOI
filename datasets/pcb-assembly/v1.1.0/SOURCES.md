@@ -1,1 +1,8 @@
-IyBCYWNrZ3JvdW5kIHJlZmVyZW5jZXMgLyDog4zmma/lj4LogIMKClRoZXNlIGxpbmtzIGFyZSB1c2VkIHRvIGNoZWNrIGNvbmNlcHRzLiBObyBleHRlcm5hbCB0ZXh0LCBmaWd1cmVzLCB0YWJsZXMgb3IgbnVtZXJpY2FsIHJlY29tbWVuZGF0aW9ucyBhcmUgaW5jbHVkZWQuIC8g5LuF55So5LqO5qC45a+55qaC5b+177yM5LiN6L2s6L295Y6f5paH44CB5Zu+6KGo5oiW5pWw5YC85bu66K6u44CCCgp8IFJlZmVyZW5jZSBJRCB8IFNvdXJjZSB8IFNjb3BlIHwKfC0tLXwtLS18LS0tfAp8IGBwY2JhLWJhY2tncm91bmRgIHwgW1N1cmZhY2UtbW91bnQgdGVjaG5vbG9neV0oaHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvU3VyZmFjZS1tb3VudF90ZWNobm9sb2d5KSDCtyBbVGhyb3VnaC1ob2xlIHRlY2hub2xvZ3ldKGh0dHBzOi8vZW4ud2lraXBlZGlhLm9yZy93aWtpL1Rocm91Z2gtaG9sZV90ZWNobm9sb2d5KSDCtyBbU29sZGVyIHBhc3RlXShodHRwczovL2VuLndpa2lwZWRpYS5vcmcvd2lraS9Tb2xkZXJfcGFzdGUpIMK3IFtBdXRvbWF0ZWQgb3B0aWNhbCBpbnNwZWN0aW9uXShodHRwczovL2VuLndpa2lwZWRpYS5vcmcvd2lraS9BdXRvbWF0ZWRfb3B0aWNhbF9pbnNwZWN0aW9uKSB8IENvbmNlcHQgcmVmZXJlbmNlcyBvbmx5IC8g5LuF5L2c5qaC5b+15qC45a+5IHwKfCBgZWRpdG9yaWFsYCB8IE1lY2hhbm9GYWIgb3JpZ2luYWwgYW5ub3RhdGlvbiBjb252ZW50aW9ucyAvIOacrOaVsOaNrumbhuWOn+WIm+agh+azqOe6puWumiB8IENvbmNlcHQgcmVmZXJlbmNlcyBvbmx5IC8g5LuF5L2c5qaC5b+15qC45a+5IHwK
+# Background references / 背景参考
+
+These links are used to check concepts. No external text, figures, tables or numerical recommendations are included. / 仅用于核对概念，不转载原文、图表或数值建议。
+
+| Reference ID | Source | Scope |
+|---|---|---|
+| `pcba-background` | [Surface-mount technology](https://en.wikipedia.org/wiki/Surface-mount_technology) · [Through-hole technology](https://en.wikipedia.org/wiki/Through-hole_technology) · [Solder paste](https://en.wikipedia.org/wiki/Solder_paste) · [Automated optical inspection](https://en.wikipedia.org/wiki/Automated_optical_inspection) | Concept references only / 仅作概念核对 |
+| `editorial` | MechanoFab original annotation conventions / 本数据集原创标注约定 | Concept references only / 仅作概念核对 |

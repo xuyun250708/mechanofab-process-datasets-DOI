@@ -1,1 +1,119 @@
-ewogICIkc2NoZW1hIjogImh0dHBzOi8vanNvbi1zY2hlbWEub3JnL2RyYWZ0LzIwMjAtMTIvc2NoZW1hIiwKICAidGl0bGUiOiAiSWxsdXN0cmF0aXZlIG1hbnVmYWN0dXJpbmcgYW5ub3RhdGlvbiIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAiYWRkaXRpb25hbFByb3BlcnRpZXMiOiBmYWxzZSwKICAicmVxdWlyZWQiOiBbCiAgICAiaWQiLAogICAgImtpbmQiLAogICAgInRpdGxlX2VuIiwKICAgICJ0aXRsZV96aCIsCiAgICAic3RlcHMiLAogICAgImxlc3Nvbl9lbiIsCiAgICAibGVzc29uX3poIgogIF0sCiAgInByb3BlcnRpZXMiOiB7CiAgICAiaWQiOiB7CiAgICAgICJ0eXBlIjogInN0cmluZyIsCiAgICAgICJwYXR0ZXJuIjogIl5hbS1leC1bMC05XXsyfSQiCiAgICB9LAogICAgImtpbmQiOiB7CiAgICAgICJlbnVtIjogWwogICAgICAgICJpbGx1c3RyYXRpdmUiLAogICAgICAgICJjb3VudGVyZXhhbXBsZSIKICAgICAgXQogICAgfSwKICAgICJ0aXRsZV9lbiI6IHsKICAgICAgIiRyZWYiOiAiIy8kZGVmcy90ZXh0IgogICAgfSwKICAgICJ0aXRsZV96aCI6IHsKICAgICAgIiRyZWYiOiAiIy8kZGVmcy90ZXh0IgogICAgfSwKICAgICJsZXNzb25fZW4iOiB7CiAgICAgICIkcmVmIjogIiMvJGRlZnMvdGV4dCIKICAgIH0sCiAgICAibGVzc29uX3poIjogewogICAgICAiJHJlZiI6ICIjLyRkZWZzL3RleHQiCiAgICB9LAogICAgInN0ZXBzIjogewogICAgICAidHlwZSI6ICJhcnJheSIsCiAgICAgICJtaW5JdGVtcyI6IDEsCiAgICAgICJpdGVtcyI6IHsKICAgICAgICAidHlwZSI6ICJvYmplY3QiLAogICAgICAgICJhZGRpdGlvbmFsUHJvcGVydGllcyI6IGZhbHNlLAogICAgICAgICJyZXF1aXJlZCI6IFsKICAgICAgICAgICJ0ZXJtX2lkIiwKICAgICAgICAgICJvYmplY3RfZW4iLAogICAgICAgICAgIm9iamVjdF96aCIKICAgICAgICBdLAogICAgICAgICJwcm9wZXJ0aWVzIjogewogICAgICAgICAgInRlcm1faWQiOiB7CiAgICAgICAgICAgICIkcmVmIjogIiMvJGRlZnMvcHJvY2Vzc19pZCIKICAgICAgICAgIH0sCiAgICAgICAgICAib2JqZWN0X2VuIjogewogICAgICAgICAgICAiJHJlZiI6ICIjLyRkZWZzL3RleHQiCiAgICAgICAgICB9LAogICAgICAgICAgIm9iamVjdF96aCI6IHsKICAgICAgICAgICAgIiRyZWYiOiAiIy8kZGVmcy90ZXh0IgogICAgICAgICAgfSwKICAgICAgICAgICJldmlkZW5jZV9raW5kIjogewogICAgICAgICAgICAiZW51bSI6IFsKICAgICAgICAgICAgICAiZGVzaWduX3JlcXVpcmVtZW50IiwKICAgICAgICAgICAgICAicHJvY2Vzc19zZXR0aW5nIgogICAgICAgICAgICBdCiAgICAgICAgICB9LAogICAgICAgICAgIm1hdGVyaWFscyI6IHsKICAgICAgICAgICAgInR5cGUiOiAiYXJyYXkiLAogICAgICAgICAgICAiaXRlbXMiOiB7CiAgICAgICAgICAgICAgInR5cGUiOiAib2JqZWN0IiwKICAgICAgICAgICAgICAiYWRkaXRpb25hbFByb3BlcnRpZXMiOiBmYWxzZSwKICAgICAgICAgICAgICAicmVxdWlyZWQiOiBbCiAgICAgICAgICAgICAgICAidGVybV9pZCIsCiAgICAgICAgICAgICAgICAicm9sZSIKICAgICAgICAgICAgICBdLAogICAgICAgICAgICAgICJwcm9wZXJ0aWVzIjogewogICAgICAgICAgICAgICAgInRlcm1faWQiOiB7CiAgICAgICAgICAgICAgICAgICIkcmVmIjogIiMvJGRlZnMvbWF0ZXJpYWxfaWQiCiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgInJvbGUiOiB7CiAgICAgICAgICAgICAgICAgICJlbnVtIjogWwogICAgICAgICAgICAgICAgICAgICJ0b29sX21hdGVyaWFsIiwKICAgICAgICAgICAgICAgICAgICAicGFydF9tYXRlcmlhbCIKICAgICAgICAgICAgICAgICAgXQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgfQogICAgICAgIH0KICAgICAgfQogICAgfQogIH0sCiAgIiRkZWZzIjogewogICAgInRleHQiOiB7CiAgICAgICJ0eXBlIjogInN0cmluZyIsCiAgICAgICJtaW5MZW5ndGgiOiAxCiAgICB9LAogICAgInByb2Nlc3NfaWQiOiB7CiAgICAgICJlbnVtIjogWwogICAgICAgICJhbS1kZXBvd2RlciIsCiAgICAgICAgImFtLWluc3BlY3QiLAogICAgICAgICJhbS1tYXRlcmlhbC1leHRydXNpb24iLAogICAgICAgICJhbS1wb3N0LWN1cmUiLAogICAgICAgICJhbS1wb3dkZXItYmVkIiwKICAgICAgICAiYW0tc2xhIiwKICAgICAgICAiYW0tc2xpY2luZyIsCiAgICAgICAgImFtLXNscyIsCiAgICAgICAgImFtLXN1cHBvcnQtcmVtb3ZhbCIsCiAgICAgICAgImFtLXZhdCIsCiAgICAgICAgImFtLXdhc2giCiAgICAgIF0KICAgIH0sCiAgICAibWF0ZXJpYWxfaWQiOiB7CiAgICAgICJlbnVtIjogWwogICAgICAgICJhbS1maWxhbWVudCIsCiAgICAgICAgImFtLXBob3RvcG9seW1lciIsCiAgICAgICAgImFtLXBvd2RlciIKICAgICAgXQogICAgfQogIH0KfQo=
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Illustrative manufacturing annotation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "kind",
+    "title_en",
+    "title_zh",
+    "steps",
+    "lesson_en",
+    "lesson_zh"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^am-ex-[0-9]{2}$"
+    },
+    "kind": {
+      "enum": [
+        "illustrative",
+        "counterexample"
+      ]
+    },
+    "title_en": {
+      "$ref": "#/$defs/text"
+    },
+    "title_zh": {
+      "$ref": "#/$defs/text"
+    },
+    "lesson_en": {
+      "$ref": "#/$defs/text"
+    },
+    "lesson_zh": {
+      "$ref": "#/$defs/text"
+    },
+    "steps": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "term_id",
+          "object_en",
+          "object_zh"
+        ],
+        "properties": {
+          "term_id": {
+            "$ref": "#/$defs/process_id"
+          },
+          "object_en": {
+            "$ref": "#/$defs/text"
+          },
+          "object_zh": {
+            "$ref": "#/$defs/text"
+          },
+          "evidence_kind": {
+            "enum": [
+              "design_requirement",
+              "process_setting"
+            ]
+          },
+          "materials": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "term_id",
+                "role"
+              ],
+              "properties": {
+                "term_id": {
+                  "$ref": "#/$defs/material_id"
+                },
+                "role": {
+                  "enum": [
+                    "tool_material",
+                    "part_material"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "process_id": {
+      "enum": [
+        "am-depowder",
+        "am-inspect",
+        "am-material-extrusion",
+        "am-post-cure",
+        "am-powder-bed",
+        "am-sla",
+        "am-slicing",
+        "am-sls",
+        "am-support-removal",
+        "am-vat",
+        "am-wash"
+      ]
+    },
+    "material_id": {
+      "enum": [
+        "am-filament",
+        "am-photopolymer",
+        "am-powder"
+      ]
+    }
+  }
+}

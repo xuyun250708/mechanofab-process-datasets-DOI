@@ -1,1 +1,114 @@
-ewogICIkc2NoZW1hIjogImh0dHBzOi8vanNvbi1zY2hlbWEub3JnL2RyYWZ0LzIwMjAtMTIvc2NoZW1hIiwKICAidGl0bGUiOiAiSWxsdXN0cmF0aXZlIG1hbnVmYWN0dXJpbmcgYW5ub3RhdGlvbiIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAiYWRkaXRpb25hbFByb3BlcnRpZXMiOiBmYWxzZSwKICAicmVxdWlyZWQiOiBbCiAgICAiaWQiLAogICAgImtpbmQiLAogICAgInRpdGxlX2VuIiwKICAgICJ0aXRsZV96aCIsCiAgICAic3RlcHMiLAogICAgImxlc3Nvbl9lbiIsCiAgICAibGVzc29uX3poIgogIF0sCiAgInByb3BlcnRpZXMiOiB7CiAgICAiaWQiOiB7CiAgICAgICJ0eXBlIjogInN0cmluZyIsCiAgICAgICJwYXR0ZXJuIjogIl5jYXN0LWV4LVswLTldezJ9JCIKICAgIH0sCiAgICAia2luZCI6IHsKICAgICAgImVudW0iOiBbCiAgICAgICAgImlsbHVzdHJhdGl2ZSIsCiAgICAgICAgImNvdW50ZXJleGFtcGxlIgogICAgICBdCiAgICB9LAogICAgInRpdGxlX2VuIjogewogICAgICAiJHJlZiI6ICIjLyRkZWZzL3RleHQiCiAgICB9LAogICAgInRpdGxlX3poIjogewogICAgICAiJHJlZiI6ICIjLyRkZWZzL3RleHQiCiAgICB9LAogICAgImxlc3Nvbl9lbiI6IHsKICAgICAgIiRyZWYiOiAiIy8kZGVmcy90ZXh0IgogICAgfSwKICAgICJsZXNzb25femgiOiB7CiAgICAgICIkcmVmIjogIiMvJGRlZnMvdGV4dCIKICAgIH0sCiAgICAic3RlcHMiOiB7CiAgICAgICJ0eXBlIjogImFycmF5IiwKICAgICAgIm1pbkl0ZW1zIjogMSwKICAgICAgIml0ZW1zIjogewogICAgICAgICJ0eXBlIjogIm9iamVjdCIsCiAgICAgICAgImFkZGl0aW9uYWxQcm9wZXJ0aWVzIjogZmFsc2UsCiAgICAgICAgInJlcXVpcmVkIjogWwogICAgICAgICAgInRlcm1faWQiLAogICAgICAgICAgIm9iamVjdF9lbiIsCiAgICAgICAgICAib2JqZWN0X3poIgogICAgICAgIF0sCiAgICAgICAgInByb3BlcnRpZXMiOiB7CiAgICAgICAgICAidGVybV9pZCI6IHsKICAgICAgICAgICAgIiRyZWYiOiAiIy8kZGVmcy9wcm9jZXNzX2lkIgogICAgICAgICAgfSwKICAgICAgICAgICJvYmplY3RfZW4iOiB7CiAgICAgICAgICAgICIkcmVmIjogIiMvJGRlZnMvdGV4dCIKICAgICAgICAgIH0sCiAgICAgICAgICAib2JqZWN0X3poIjogewogICAgICAgICAgICAiJHJlZiI6ICIjLyRkZWZzL3RleHQiCiAgICAgICAgICB9LAogICAgICAgICAgImV2aWRlbmNlX2tpbmQiOiB7CiAgICAgICAgICAgICJlbnVtIjogWwogICAgICAgICAgICAgICJkZXNpZ25fcmVxdWlyZW1lbnQiLAogICAgICAgICAgICAgICJwcm9jZXNzX3NldHRpbmciCiAgICAgICAgICAgIF0KICAgICAgICAgIH0sCiAgICAgICAgICAibWF0ZXJpYWxzIjogewogICAgICAgICAgICAidHlwZSI6ICJhcnJheSIsCiAgICAgICAgICAgICJpdGVtcyI6IHsKICAgICAgICAgICAgICAidHlwZSI6ICJvYmplY3QiLAogICAgICAgICAgICAgICJhZGRpdGlvbmFsUHJvcGVydGllcyI6IGZhbHNlLAogICAgICAgICAgICAgICJyZXF1aXJlZCI6IFsKICAgICAgICAgICAgICAgICJ0ZXJtX2lkIiwKICAgICAgICAgICAgICAgICJyb2xlIgogICAgICAgICAgICAgIF0sCiAgICAgICAgICAgICAgInByb3BlcnRpZXMiOiB7CiAgICAgICAgICAgICAgICAidGVybV9pZCI6IHsKICAgICAgICAgICAgICAgICAgIiRyZWYiOiAiIy8kZGVmcy9tYXRlcmlhbF9pZCIKICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAicm9sZSI6IHsKICAgICAgICAgICAgICAgICAgImVudW0iOiBbCiAgICAgICAgICAgICAgICAgICAgInRvb2xfbWF0ZXJpYWwiLAogICAgICAgICAgICAgICAgICAgICJwYXJ0X21hdGVyaWFsIgogICAgICAgICAgICAgICAgICBdCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICB9CiAgICAgICAgfQogICAgICB9CiAgICB9CiAgfSwKICAiJGRlZnMiOiB7CiAgICAidGV4dCI6IHsKICAgICAgInR5cGUiOiAic3RyaW5nIiwKICAgICAgIm1pbkxlbmd0aCI6IDEKICAgIH0sCiAgICAicHJvY2Vzc19pZCI6IHsKICAgICAgImVudW0iOiBbCiAgICAgICAgImNhc3QtZGllLWNhc3RpbmciLAogICAgICAgICJjYXN0LWdyYXZpdHkiLAogICAgICAgICJjYXN0LWluc3BlY3Rpb24iLAogICAgICAgICJjYXN0LWludmVzdG1lbnQiLAogICAgICAgICJjYXN0LWxvdy1wcmVzc3VyZSIsCiAgICAgICAgImNhc3QtbWFjaGluaW5nIiwKICAgICAgICAiY2FzdC1zYW5kLWNhc3RpbmciLAogICAgICAgICJjYXN0LXRyaW0iCiAgICAgIF0KICAgIH0sCiAgICAibWF0ZXJpYWxfaWQiOiB7CiAgICAgICJlbnVtIjogWwogICAgICAgICJjYXN0LW1lbHQiCiAgICAgIF0KICAgIH0KICB9Cn0K
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Illustrative manufacturing annotation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "kind",
+    "title_en",
+    "title_zh",
+    "steps",
+    "lesson_en",
+    "lesson_zh"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^cast-ex-[0-9]{2}$"
+    },
+    "kind": {
+      "enum": [
+        "illustrative",
+        "counterexample"
+      ]
+    },
+    "title_en": {
+      "$ref": "#/$defs/text"
+    },
+    "title_zh": {
+      "$ref": "#/$defs/text"
+    },
+    "lesson_en": {
+      "$ref": "#/$defs/text"
+    },
+    "lesson_zh": {
+      "$ref": "#/$defs/text"
+    },
+    "steps": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "term_id",
+          "object_en",
+          "object_zh"
+        ],
+        "properties": {
+          "term_id": {
+            "$ref": "#/$defs/process_id"
+          },
+          "object_en": {
+            "$ref": "#/$defs/text"
+          },
+          "object_zh": {
+            "$ref": "#/$defs/text"
+          },
+          "evidence_kind": {
+            "enum": [
+              "design_requirement",
+              "process_setting"
+            ]
+          },
+          "materials": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "term_id",
+                "role"
+              ],
+              "properties": {
+                "term_id": {
+                  "$ref": "#/$defs/material_id"
+                },
+                "role": {
+                  "enum": [
+                    "tool_material",
+                    "part_material"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "process_id": {
+      "enum": [
+        "cast-die-casting",
+        "cast-gravity",
+        "cast-inspection",
+        "cast-investment",
+        "cast-low-pressure",
+        "cast-machining",
+        "cast-sand-casting",
+        "cast-trim"
+      ]
+    },
+    "material_id": {
+      "enum": [
+        "cast-melt"
+      ]
+    }
+  }
+}

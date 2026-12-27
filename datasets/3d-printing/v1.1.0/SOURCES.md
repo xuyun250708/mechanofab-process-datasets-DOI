@@ -1,1 +1,8 @@
-IyBCYWNrZ3JvdW5kIHJlZmVyZW5jZXMgLyDog4zmma/lj4LogIMKClRoZXNlIGxpbmtzIGFyZSB1c2VkIHRvIGNoZWNrIGNvbmNlcHRzLiBObyBleHRlcm5hbCB0ZXh0LCBmaWd1cmVzLCB0YWJsZXMgb3IgbnVtZXJpY2FsIHJlY29tbWVuZGF0aW9ucyBhcmUgaW5jbHVkZWQuIC8g5LuF55So5LqO5qC45a+55qaC5b+177yM5LiN6L2s6L295Y6f5paH44CB5Zu+6KGo5oiW5pWw5YC85bu66K6u44CCCgp8IFJlZmVyZW5jZSBJRCB8IFNvdXJjZSB8IFNjb3BlIHwKfC0tLXwtLS18LS0tfAp8IGBhbWAgfCBbM0QgcHJpbnRpbmddKGh0dHBzOi8vZW4ud2lraXBlZGlhLm9yZy93aWtpLzNEX3ByaW50aW5nKSB8IOW4uOingeWinuadkOW3peiJuuOAgeadkOaWmeW9ouaAgeWSjOWQjuWkhOeQhuOAgiB8CnwgYGVkaXRvcmlhbGAgfCDmnKzmibnljp/liJvmoIfms6jnuqblrpogfCDlpoLkvZXmoIfms6jlr7nosaHkuI7or4Hmja7nsbvliKvvvJvkuI3nrYnlkIzkuo7ooYzkuJrmoIflh4bjgIIgfAo=
+# Background references / 背景参考
+
+These links are used to check concepts. No external text, figures, tables or numerical recommendations are included. / 仅用于核对概念，不转载原文、图表或数值建议。
+
+| Reference ID | Source | Scope |
+|---|---|---|
+| `am` | [3D printing](https://en.wikipedia.org/wiki/3D_printing) | 常见增材工艺、材料形态和后处理。 |
+| `editorial` | 本批原创标注约定 | 如何标注对象与证据类别；不等同于行业标准。 |

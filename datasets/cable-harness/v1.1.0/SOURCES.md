@@ -1,1 +1,8 @@
-IyBCYWNrZ3JvdW5kIHJlZmVyZW5jZXMgLyDog4zmma/lj4LogIMKClRoZXNlIGxpbmtzIGFyZSB1c2VkIHRvIGNoZWNrIGNvbmNlcHRzLiBObyBleHRlcm5hbCB0ZXh0LCBmaWd1cmVzLCB0YWJsZXMgb3IgbnVtZXJpY2FsIHJlY29tbWVuZGF0aW9ucyBhcmUgaW5jbHVkZWQuIC8g5LuF55So5LqO5qC45a+55qaC5b+177yM5LiN6L2s6L295Y6f5paH44CB5Zu+6KGo5oiW5pWw5YC85bu66K6u44CCCgp8IFJlZmVyZW5jZSBJRCB8IFNvdXJjZSB8IFNjb3BlIHwKfC0tLXwtLS18LS0tfAp8IGBjaC1iYWNrZ3JvdW5kYCB8IFtDYWJsZSBoYXJuZXNzXShodHRwczovL2VuLndpa2lwZWRpYS5vcmcvd2lraS9DYWJsZV9oYXJuZXNzKSDCtyBbQ3JpbXAgKGVsZWN0cmljYWwpXShodHRwczovL2VuLndpa2lwZWRpYS5vcmcvd2lraS9DcmltcF8oZWxlY3RyaWNhbCkpIMK3IFtDb250aW51aXR5IHRlc3RdKGh0dHBzOi8vZW4ud2lraXBlZGlhLm9yZy93aWtpL0NvbnRpbnVpdHlfdGVzdCkgwrcgW092ZXJtb2xkaW5nXShodHRwczovL2VuLndpa2lwZWRpYS5vcmcvd2lraS9PdmVybW9sZGluZykgfCBDb25jZXB0IHJlZmVyZW5jZXMgb25seSAvIOS7heS9nOamguW/teaguOWvuSB8CnwgYGVkaXRvcmlhbGAgfCBNZWNoYW5vRmFiIG9yaWdpbmFsIGFubm90YXRpb24gY29udmVudGlvbnMgLyDmnKzmlbDmja7pm4bljp/liJvmoIfms6jnuqblrpogfCBDb25jZXB0IHJlZmVyZW5jZXMgb25seSAvIOS7heS9nOamguW/teaguOWvuSB8Cg==
+# Background references / 背景参考
+
+These links are used to check concepts. No external text, figures, tables or numerical recommendations are included. / 仅用于核对概念，不转载原文、图表或数值建议。
+
+| Reference ID | Source | Scope |
+|---|---|---|
+| `ch-background` | [Cable harness](https://en.wikipedia.org/wiki/Cable_harness) · [Crimp (electrical)](https://en.wikipedia.org/wiki/Crimp_(electrical)) · [Continuity test](https://en.wikipedia.org/wiki/Continuity_test) · [Overmolding](https://en.wikipedia.org/wiki/Overmolding) | Concept references only / 仅作概念核对 |
+| `editorial` | MechanoFab original annotation conventions / 本数据集原创标注约定 | Concept references only / 仅作概念核对 |

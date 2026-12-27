@@ -1,1 +1,8 @@
-IyBCYWNrZ3JvdW5kIHJlZmVyZW5jZXMgLyDog4zmma/lj4LogIMKClRoZXNlIGxpbmtzIGFyZSB1c2VkIHRvIGNoZWNrIGNvbmNlcHRzLiBObyBleHRlcm5hbCB0ZXh0LCBmaWd1cmVzLCB0YWJsZXMgb3IgbnVtZXJpY2FsIHJlY29tbWVuZGF0aW9ucyBhcmUgaW5jbHVkZWQuIC8g5LuF55So5LqO5qC45a+55qaC5b+177yM5LiN6L2s6L295Y6f5paH44CB5Zu+6KGo5oiW5pWw5YC85bu66K6u44CCCgp8IFJlZmVyZW5jZSBJRCB8IFNvdXJjZSB8IFNjb3BlIHwKfC0tLXwtLS18LS0tfAp8IGBqb2luLWJhY2tncm91bmRgIHwgW0Fzc2VtYmx5IGxpbmVdKGh0dHBzOi8vZW4ud2lraXBlZGlhLm9yZy93aWtpL0Fzc2VtYmx5X2xpbmUpIMK3IFtXZWxkaW5nXShodHRwczovL2VuLndpa2lwZWRpYS5vcmcvd2lraS9XZWxkaW5nKSDCtyBbRmFzdGVuZXJdKGh0dHBzOi8vZW4ud2lraXBlZGlhLm9yZy93aWtpL0Zhc3RlbmVyKSDCtyBbQWRoZXNpdmUgYm9uZGluZ10oaHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvQWRoZXNpdmVfYm9uZGluZykgwrcgW1VsdHJhc29uaWMgd2VsZGluZ10oaHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvVWx0cmFzb25pY193ZWxkaW5nKSB8IENvbmNlcHQgcmVmZXJlbmNlcyBvbmx5IC8g5LuF5L2c5qaC5b+15qC45a+5IHwKfCBgZWRpdG9yaWFsYCB8IE1lY2hhbm9GYWIgb3JpZ2luYWwgYW5ub3RhdGlvbiBjb252ZW50aW9ucyAvIOacrOaVsOaNrumbhuWOn+WIm+agh+azqOe6puWumiB8IENvbmNlcHQgcmVmZXJlbmNlcyBvbmx5IC8g5LuF5L2c5qaC5b+15qC45a+5IHwK
+# Background references / 背景参考
+
+These links are used to check concepts. No external text, figures, tables or numerical recommendations are included. / 仅用于核对概念，不转载原文、图表或数值建议。
+
+| Reference ID | Source | Scope |
+|---|---|---|
+| `join-background` | [Assembly line](https://en.wikipedia.org/wiki/Assembly_line) · [Welding](https://en.wikipedia.org/wiki/Welding) · [Fastener](https://en.wikipedia.org/wiki/Fastener) · [Adhesive bonding](https://en.wikipedia.org/wiki/Adhesive_bonding) · [Ultrasonic welding](https://en.wikipedia.org/wiki/Ultrasonic_welding) | Concept references only / 仅作概念核对 |
+| `editorial` | MechanoFab original annotation conventions / 本数据集原创标注约定 | Concept references only / 仅作概念核对 |

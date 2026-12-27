@@ -1,1 +1,9 @@
-IyBCYWNrZ3JvdW5kIHJlZmVyZW5jZXMgLyDog4zmma/lj4LogIMKClRoZXNlIGxpbmtzIGFyZSB1c2VkIHRvIGNoZWNrIGNvbmNlcHRzLiBObyBleHRlcm5hbCB0ZXh0LCBmaWd1cmVzLCB0YWJsZXMgb3IgbnVtZXJpY2FsIHJlY29tbWVuZGF0aW9ucyBhcmUgaW5jbHVkZWQuIC8g5LuF55So5LqO5qC45a+55qaC5b+177yM5LiN6L2s6L295Y6f5paH44CB5Zu+6KGo5oiW5pWw5YC85bu66K6u44CCCgp8IFJlZmVyZW5jZSBJRCB8IFNvdXJjZSB8IFNjb3BlIHwKfC0tLXwtLS18LS0tfAp8IGBtaWxsYCB8IFtNaWxsaW5nXShodHRwczovL2VuLndpa2lwZWRpYS5vcmcvd2lraS9NaWxsaW5nXyhtYWNoaW5pbmcpKSB8IOmTo+WJiuOAgeWIgOWFt+WSjOijheWkueWIhuexu+OAgiB8CnwgYHR1cm5gIHwgW1R1cm5pbmddKGh0dHBzOi8vZW4ud2lraXBlZGlhLm9yZy93aWtpL1R1cm5pbmcpIHwg6L2m5YmK5LiO5bel5Lu25peL6L2s77yM5Y+K5bi46KeB6L2m5YmK5pyv6K+t44CCIHwKfCBgZWRpdG9yaWFsYCB8IOacrOaJueWOn+WIm+agh+azqOe6puWumiB8IOWmguS9leagh+azqOWvueixoeS4juivgeaNruexu+WIq++8m+S4jeetieWQjOS6juihjOS4muagh+WHhuOAgiB8Cg==
+# Background references / 背景参考
+
+These links are used to check concepts. No external text, figures, tables or numerical recommendations are included. / 仅用于核对概念，不转载原文、图表或数值建议。
+
+| Reference ID | Source | Scope |
+|---|---|---|
+| `mill` | [Milling](https://en.wikipedia.org/wiki/Milling_(machining)) | 铣削、刀具和装夹分类。 |
+| `turn` | [Turning](https://en.wikipedia.org/wiki/Turning) | 车削与工件旋转，及常见车削术语。 |
+| `editorial` | 本批原创标注约定 | 如何标注对象与证据类别；不等同于行业标准。 |

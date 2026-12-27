@@ -1,1 +1,7 @@
-IyBCYWNrZ3JvdW5kIHJlZmVyZW5jZXMgLyDog4zmma/lj4LogIMKClRoZXNlIGxpbmtzIGFyZSB1c2VkIHRvIGNoZWNrIGNvbmNlcHRzLiBObyBleHRlcm5hbCB0ZXh0LCBmaWd1cmVzLCB0YWJsZXMgb3IgbnVtZXJpY2FsIHJlY29tbWVuZGF0aW9ucyBhcmUgaW5jbHVkZWQuIC8g5LuF55So5LqO5qC45a+55qaC5b+177yM5LiN6L2s6L295Y6f5paH44CB5Zu+6KGo5oiW5pWw5YC85bu66K6u44CCCgp8IFJlZmVyZW5jZSBJRCB8IFNvdXJjZSB8IFNjb3BlIHwKfC0tLXwtLS18LS0tfAp8IGBwY2ItYmFja2dyb3VuZGAgfCBbUHJpbnRlZCBjaXJjdWl0IGJvYXJkXShodHRwczovL2VuLndpa2lwZWRpYS5vcmcvd2lraS9QcmludGVkX2NpcmN1aXRfYm9hcmQpIMK3IFtGbGV4aWJsZSBlbGVjdHJvbmljc10oaHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvRmxleGlibGVfZWxlY3Ryb25pY3MpIMK3IFtWaWEgKGVsZWN0cm9uaWNzKV0oaHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvVmlhXyhlbGVjdHJvbmljcykpIHwgQ29uY2VwdCByZWZlcmVuY2VzIG9ubHkgLyDku4XkvZzmpoLlv7XmoLjlr7kgfAo=
+# Background references / 背景参考
+
+These links are used to check concepts. No external text, figures, tables or numerical recommendations are included. / 仅用于核对概念，不转载原文、图表或数值建议。
+
+| Reference ID | Source | Scope |
+|---|---|---|
+| `pcb-background` | [Printed circuit board](https://en.wikipedia.org/wiki/Printed_circuit_board) · [Flexible electronics](https://en.wikipedia.org/wiki/Flexible_electronics) · [Via (electronics)](https://en.wikipedia.org/wiki/Via_(electronics)) | Concept references only / 仅作概念核对 |

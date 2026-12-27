@@ -1,1 +1,10 @@
-Y2ZmLXZlcnNpb246IDEuMi4wCm1lc3NhZ2U6ICdQbGVhc2UgY2l0ZSB0aGlzIFplbm9kbyB2ZXJzaW9uIERPSSB3aGVuIHVzaW5nIHRoZSBkYXRhc2V0LicKdHlwZTogZGF0YXNldAp0aXRsZTogIkNhYmxlIGFuZCBXaXJlIEhhcm5lc3MgTWFudWZhY3R1cmluZzogQmlsaW5ndWFsIFZvY2FidWxhcnkgYW5kIFByb2Nlc3MgQW5ub3RhdGlvbiBHdWlkZSIKYXV0aG9yczoKICAtIG5hbWU6IE1lY2hhbm9GYWIKdmVyc2lvbjogJzEuMS4wJwpkb2k6ICcxMC41MjgxL3plbm9kby4yNTY4NjA3MicKdXJsOiAnaHR0cHM6Ly9kb2kub3JnLzEwLjUyODEvemVub2RvLjI1Njg2MDcyJwpsaWNlbnNlOiBDQy1CWS00LjAK
+cff-version: 1.2.0
+message: 'Please cite this Zenodo version DOI when using the dataset.'
+type: dataset
+title: "Cable and Wire Harness Manufacturing: Bilingual Vocabulary and Process Annotation Guide"
+authors:
+  - name: MechanoFab
+version: '1.1.0'
+doi: '10.5281/zenodo.25686072'
+url: 'https://doi.org/10.5281/zenodo.25686072'
+license: CC-BY-4.0

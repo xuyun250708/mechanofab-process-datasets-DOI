@@ -1,1 +1,10 @@
-Y2ZmLXZlcnNpb246IDEuMi4wCm1lc3NhZ2U6ICdQbGVhc2UgY2l0ZSB0aGlzIFplbm9kbyB2ZXJzaW9uIERPSSB3aGVuIHVzaW5nIHRoZSBkYXRhc2V0LicKdHlwZTogZGF0YXNldAp0aXRsZTogIk1ldGFsIENhc3Rpbmc6IEJpbGluZ3VhbCBWb2NhYnVsYXJ5IGFuZCBQcm9jZXNzIEFubm90YXRpb24gR3VpZGUiCmF1dGhvcnM6CiAgLSBuYW1lOiBNZWNoYW5vRmFiCnZlcnNpb246ICcxLjEuMCcKZG9pOiAnMTAuNTI4MS96ZW5vZG8uMjU2ODYwNTQnCnVybDogJ2h0dHBzOi8vZG9pLm9yZy8xMC41MjgxL3plbm9kby4yNTY4NjA1NCcKbGljZW5zZTogQ0MtQlktNC4wCg==
+cff-version: 1.2.0
+message: 'Please cite this Zenodo version DOI when using the dataset.'
+type: dataset
+title: "Metal Casting: Bilingual Vocabulary and Process Annotation Guide"
+authors:
+  - name: MechanoFab
+version: '1.1.0'
+doi: '10.5281/zenodo.25686054'
+url: 'https://doi.org/10.5281/zenodo.25686054'
+license: CC-BY-4.0
