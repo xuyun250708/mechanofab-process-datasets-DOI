@@ -1,0 +1,21 @@
+id,category,en,zh,definition_en,definition_zh,source
+vr-casting,process,Silicone-tool vacuum casting,硅胶模真空浇注,Forming a resin copy in a silicone tool with vacuum assistance.,借助真空在硅胶模具中浇注树脂复制件。,casting
+vr-master,object,Master pattern,母模,The reference object whose geometry is transferred to the soft mold.,其几何形状被复制到软模中的参考对象。,casting
+vr-master-making,process,Master fabrication,母模制作,Making the reference object used for tool formation.,制作供后续成模使用的参考对象。,casting
+vr-existing-master,context,Existing master,已有母模,A supplied master whose prior manufacturing route is not implied.,已提供的母模；不由此推断其先前制造路线。,editorial
+vr-soft-mold,object,Silicone soft mold,硅胶软模,A flexible silicone tool used to shape the casting material.,用于给浇注材料成形的柔性硅胶工装。,casting
+vr-toolmaking,process,Silicone mold preparation,硅胶模具制作,Preparing the silicone tool around a reference pattern.,围绕参考母模制备硅胶成形工装。,casting
+vr-tool-silicone,material,Tooling silicone,模具硅胶,Silicone used as tool material rather than as the resin copy.,用于成形工装而不是用于树脂复制件的硅胶。,casting
+vr-resin,material,Casting resin,浇注树脂,The material that hardens into the cast copy.,固化后成为浇注复制件的材料。,casting
+vr-pu,material,Polyurethane casting resin,聚氨酯浇注树脂,A polyurethane-based casting material; a family label rather than a grade claim.,以聚氨酯为基础的浇注材料；此处仅指材料族而非牌号。,casting
+vr-replica,object,Cast replica,浇注复制件,The cured part produced in the soft mold.,在软模中形成的固化制件。,casting
+vr-degas,process,Degassing,脱泡,Removing entrained gas from a material before the next operation.,在后续工序前去除材料中夹带的气体。,casting
+vr-chamber,tooling,Vacuum chamber,真空腔,An enclosure used to carry out an operation below ambient pressure.,用于在低于环境压力的条件下进行操作的封闭空间。,casting
+vr-runner,feature,Feed passage,进料通道,A route by which liquid material enters the mold cavity.,液态材料进入模腔所经过的通道。,casting
+vr-cavity,feature,Mold cavity,模腔,The space within the tool that shapes the resin copy.,模具中用于确定树脂复制件形状的空间。,casting
+vr-parting,feature,Parting interface,分型界面,Where sections of the tool meet and are separated for release.,模具各部分接合并在取件时分开的界面。,casting
+vr-cure,process,Curing,固化,Hardening of the casting material or tooling material in the stated step.,所标注工序中浇注材料或工装材料的硬化。,casting
+vr-demold,process,Demolding,脱模,Separating the molded object from the tool after the relevant material has set.,在相关材料凝固后将成形对象与模具分开。,casting
+vr-trim,process,Trimming,修边,Removing surplus material from the cast piece after release.,脱模后去除浇注件上的多余材料。,casting
+vr-inspect,process,Replica inspection,复制件检验,Checking characteristics on the replica rather than on the master or mold.,在复制件上检查特征；检验对象不是母模或模具。,editorial
+vr-reuse,evidence,Observed mold reuse,模具复用观测,A documented reuse observation for a particular tool; not a universal life claim.,某个特定模具的复用观测记录；并非通用寿命声明。,editorial

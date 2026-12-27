@@ -1,0 +1,21 @@
+id,category,en,zh,definition_en,definition_zh,source
+cnc-milling,process,Milling,铣削,A rotating cutter removes material from the workpiece.,旋转刀具从工件上去除材料。,mill
+cnc-turning,process,Turning,车削,A cutting tool removes material from a rotating workpiece.,切削刀具从旋转工件上去除材料。,turn
+cnc-turn-mill,process,Turn-mill machining,车铣复合,Turning and milling operations carried out within a combined machining setup or system.,在复合加工设备或装夹中完成车削与铣削工序。,turn
+cnc-three-axis,process,Three-axis milling,三轴铣削,Milling with tool and workpiece positioning using three linear axes.,利用三个直线轴控制刀具与工件相对位置的铣削。,mill
+cnc-five-axis,process,Five-axis milling,五轴铣削,Milling using additional rotary axes along with linear axes; simultaneous motion requires separate evidence.,使用直线轴及附加旋转轴进行铣削；是否联动另行记录。,mill
+cnc-facing,process,Facing,端面车削,Turning a face approximately normal to the workpiece rotation axis.,车削与工件旋转轴线大致垂直的端面。,turn
+cnc-pocket,feature,Pocket,型腔槽,A recessed part feature with a floor and at least one bounding wall.,具有底面和至少一侧壁的下凹制件特征。,mill
+cnc-slot,feature,Slot,槽,A narrow elongated opening or recess in a part.,制件上的细长开口或凹槽。,mill
+cnc-shoulder,feature,Shoulder,台肩,A stepped transition between adjacent part surfaces.,制件相邻表面之间的台阶过渡。,turn
+cnc-workpiece,object,Workpiece,工件,The stock or partially made part being machined.,正在接受加工的毛坯或半成品。,mill
+cnc-cutting-tool,tooling,Cutting tool,切削刀具,The tool that engages the workpiece to remove material.,与工件接触并去除材料的刀具。,mill
+cnc-fixture,tooling,Fixture,夹具,A device that locates and holds the workpiece for an operation.,在工序中对工件进行定位和夹持的装置。,mill
+cnc-chuck,tooling,Chuck,卡盘,A workholding device that grips a part for rotation.,夹持工件并使其随主轴旋转的装置。,turn
+cnc-setup,context,Machining setup,加工装夹,The workholding and orientation arrangement for one or more operations.,用于一道或多道加工工序的夹持和姿态安排。,mill
+cnc-roughing,process,Roughing,粗加工,Material removal that leaves stock for a subsequent operation when required.,着重去除材料并按需要给后续工序留余量的加工。,turn
+cnc-finishing,process,Finishing cut,精加工切削,A cutting operation intended to produce the final machined geometry or surface.,以获得最终加工形状或表面为目的的切削工序。,turn
+cnc-diameter,feature,Diameter,直径,A size associated with a specified circular or cylindrical feature.,某一指定圆形或圆柱特征对应的尺寸。,turn
+cnc-datum,evidence,Datum reference,基准引用,A stated reference used to interpret the location or orientation of a feature.,解释特征位置或方向时使用的明确基准。,editorial
+cnc-tolerance,evidence,Design tolerance,设计公差,Permitted variation for a named feature; it is a design requirement.,对指定特征允许的变动范围；属于设计要求。,editorial
+cnc-measure,evidence,Inspection observation,检验观测,An observed value tied to the inspected feature and condition.,与受检特征及检验条件绑定的观测结果。,editorial

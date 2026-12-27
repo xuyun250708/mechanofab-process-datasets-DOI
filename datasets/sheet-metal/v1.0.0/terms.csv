@@ -1,0 +1,21 @@
+id,category,en,zh,definition_en,definition_zh,source
+sm-sheet,object,Metal sheet,金属板材,Flat metal stock used as the starting material.,用作来料的平面金属板材。,sheet
+sm-blank,object,Flat blank,平面坯料,A cut sheet outline prepared for a later operation.,已切出轮廓并准备进入后续工序的板坯。,sheet
+sm-laser,process,Laser cutting,激光切割,Separating material along a path with a laser.,用激光沿路径分离材料。,sheet
+sm-punch,process,Turret punching,转塔冲压,Using a turret of selectable tools to punch or form local sheet features.,用转塔上的可选模具冲出或成形局部板材特征。,sheet
+sm-bend,process,Sheet bending,板材折弯,Forming an angle or curvature in sheet without intentionally cutting it apart.,在不以切开板材为目的的情况下形成角度或曲率。,bend
+sm-press-brake,tooling,Press brake,折弯机,A machine that forms a bend by bringing matched tooling against a sheet.,通过成组模具对板材施力形成折弯的设备。,bend
+sm-die,tooling,Bending die,折弯下模,The opposing tool that supports the sheet and helps define the forming shape.,支承板料并参与约束成形轮廓的相对模具。,bend
+sm-flange,feature,Flange,折边,A portion of sheet turned out of the adjoining main surface.,相对于相邻主表面转折出去的板材部分。,bend
+sm-bend-line,feature,Bend line,折弯线,The reference line about which a bend is located in the layout.,展开布局中用来定位折弯的参考线。,bend
+sm-radius,feature,Inside bend radius,折弯内半径,Radius on the concave side of a formed bend.,折弯成形后凹侧的曲率半径。,bend
+sm-angle,feature,Bend angle,折弯角,An angular relationship across a bend with the measurement convention stated.,折弯两侧的角度关系；记录时说明角度取法。,bend
+sm-springback,characteristic,Springback,回弹,Partial shape recovery after the forming load is removed.,成形载荷卸除后板材形状的部分回复。,bend
+sm-flat-pattern,context,Flat pattern,展开图,A flat layout used to define the blank for a formed sheet part.,用于定义成形钣金件坯料轮廓的平面展开。,bend
+sm-bend-allowance,characteristic,Bend allowance,折弯展开长度,Bend-region length used in calculating the flat pattern.,计算展开图时用于折弯区域的长度。,bend
+sm-edge,feature,Cut edge,切割边,The edge left where the sheet material was separated.,板料分离处形成的边缘。,sheet
+sm-burr,characteristic,Burr,毛刺,A small raised remnant along a worked edge.,加工边缘上残留的小凸起。,sheet
+sm-deburr,process,Deburring,去毛刺,Removing raised remnants from a worked edge.,移除加工边缘上的凸起残留物。,sheet
+sm-thickness,characteristic,Stock thickness,来料板厚,Thickness attributed to the starting sheet rather than to a verified finished feature.,归属于原始板料的厚度；并非成品特征的实测厚度。,editorial
+sm-form-inspect,process,Formed-part inspection,成形件检验,Checking selected features after forming in the stated condition.,在明确状态下检查成形后的指定特征。,editorial
+sm-tolerance,evidence,Design tolerance,设计公差,Permitted variation at a named feature and state; not an observed result.,指定特征和状态下允许的偏差；不是观测结果。,editorial

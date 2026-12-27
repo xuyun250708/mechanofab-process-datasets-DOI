@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Illustrative manufacturing annotation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "kind", "title_en", "title_zh", "steps", "lesson_en", "lesson_zh"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^(cnc|sm|vr|am)-ex-[0-9]{2}$"},
+    "kind": {"enum": ["illustrative", "counterexample"]},
+    "title_en": {"$ref": "#/$defs/text"}, "title_zh": {"$ref": "#/$defs/text"},
+    "lesson_en": {"$ref": "#/$defs/text"}, "lesson_zh": {"$ref": "#/$defs/text"},
+    "steps": {"type": "array", "minItems": 1, "items": {
+      "type": "object", "additionalProperties": false,
+      "required": ["term_id", "object_en", "object_zh"],
+      "properties": {
+        "term_id": {"$ref": "#/$defs/term"}, "object_en": {"$ref": "#/$defs/text"}, "object_zh": {"$ref": "#/$defs/text"},
+        "evidence_kind": {"enum": ["design_requirement", "process_setting"]},
+        "materials": {"type": "array", "items": {"type": "object", "additionalProperties": false,
+          "required": ["term_id", "role"], "properties": {
+            "term_id": {"$ref": "#/$defs/term"}, "role": {"enum": ["tool_material", "part_material"]}
+          }
+        }}
+      }
+    }}
+  },
+  "$defs": {"text": {"type": "string", "minLength": 1}, "term": {"type": "string", "pattern": "^(cnc|sm|vr|am)-[a-z]+(?:-[a-z]+)*$"}}
+}

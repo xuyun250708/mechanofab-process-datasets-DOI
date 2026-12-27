@@ -1,0 +1,21 @@
+id,category,en,zh,definition_en,definition_zh,source
+am-material-extrusion,process,Material extrusion,材料挤出,Creating a build by depositing material through an outlet along controlled paths.,沿受控路径从出口沉积材料完成构建。,am
+am-vat,process,Vat photopolymerization,槽式光聚合,Selectively solidifying a liquid photopolymer with light in a vat.,在槽内用光选择性固化液态光聚合物。,am
+am-powder-bed,process,Powder bed fusion,粉末床熔融,Using thermal energy to selectively bond regions of a powder layer.,利用热能选择性结合粉末层中的区域。,am
+am-sla,process,Stereolithography,立体光刻,Using controlled light exposure to form successive regions in a liquid photopolymer.,以受控光照在液态光聚合物中逐步形成指定区域。,am
+am-sls,process,Selective laser sintering,选择性激光烧结,Using a laser to fuse selected regions of a powder bed; this term is commonly used for polymer powder processes.,用激光结合粉床中的指定区域；该术语常用于聚合物粉末工艺。,am
+am-filament,material,Filament,丝材,Continuous feed in strand form supplied to an extrusion system.,向挤出系统连续供给的丝状材料。,am
+am-photopolymer,material,Photopolymer resin,光聚合树脂,Liquid resin formulated to react when exposed to suitable light.,在适合光照下发生反应的液态树脂。,am
+am-powder,material,Powder feedstock,粉末原料,Particulate feed material used to form layers or supply a process.,用于铺层或向工序供料的颗粒状材料。,am
+am-build,object,As-built part,刚成形制件,The part at completion of the build before the stated post-processing.,构建完成后且尚未实施指定后处理的制件。,editorial
+am-platform,tooling,Build platform,成形平台,The surface that locates or supports the build within the machine.,在设备内定位或支承构建物的表面。,am
+am-support,tooling,Support structure,支撑结构,An auxiliary structure used to support or anchor the build where the process requires it.,工艺需要时用于支承或固定构建物的辅助结构。,am
+am-orientation,context,Build orientation,成形方向,Orientation of the part coordinate system in the machine build coordinate system.,制件坐标系在设备构建坐标系中的朝向。,am
+am-layer,characteristic,Layer thickness,层厚,Thickness assigned to a build layer; not the measured accuracy of the finished part.,分配给构建层的厚度；不是制件的实测精度。,am
+am-slicing,process,Slicing,切片,Converting a digital model into layer data and instructions for the build.,将数字模型转换为构建所用的各层数据与指令。,am
+am-wash,process,Part washing,制件清洗,Removing residues from a formed part using a separate cleaning step.,以独立清洁工序去除成形制件上的残留物。,am
+am-post-cure,process,Post-curing,后固化,A separate curing operation performed after initial forming.,在初次成形之后独立进行的固化处理。,am
+am-depowder,process,Depowdering,除粉,Removing loose residual powder from the part or build volume.,去除制件或构建区域中的松散残余粉末。,am
+am-support-removal,process,Support removal,去支撑,Separating auxiliary support from the built part.,将辅助支撑与已构建制件分离。,am
+am-inspect,process,Part inspection,制件检验,Checking features in a stated condition such as as-built or after post-processing.,在刚成形或后处理后等明确状态下检查制件特征。,editorial
+am-dimensional-observation,evidence,Dimensional observation,尺寸观测,An observed dimension tied to one feature and a stated part condition.,与指定特征及明确制件状态绑定的尺寸观测。,editorial
